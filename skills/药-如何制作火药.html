@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如何制作火药 · 工艺问答录之二十四</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+:root{--paper:#f6f0e4;--paper2:#fbf7ee;--ink:#2a2320;--ink2:#4b413b;--ink3:#7d7168;--red:#a8412c;--blue:#2f5d62;--line:#d9cdb8;}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Noto Serif SC","Songti SC","STSong",serif;line-height:1.95;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:64px 28px 96px}
+.kicker{font-family:"Noto Sans SC",sans-serif;font-size:12px;letter-spacing:.22em;color:var(--red);margin:18px 0 12px}
+h1{font-size:40px;line-height:1.25;margin:0 0 10px;letter-spacing:.06em;font-weight:900}
+h1 small{display:block;font-size:15px;font-weight:400;letter-spacing:.16em;color:var(--ink3);margin-top:10px;font-family:"Noto Sans SC",sans-serif}
+.dek{font-size:18px;color:var(--ink2);margin:18px 0 0;padding-left:16px;border-left:3px solid var(--red)}
+.rule{height:1px;background:var(--line);margin:34px 0}
+h2{font-size:24px;margin:46px 0 14px;letter-spacing:.06em;font-weight:700}
+h2 .n{font-family:"Noto Sans SC",sans-serif;font-size:13px;color:var(--red);letter-spacing:.16em;display:block;margin-bottom:6px;font-weight:500}
+h3{font-size:19px;margin:28px 0 10px;letter-spacing:.04em}
+p{margin:0 0 14px;color:var(--ink2)}b{color:var(--ink)}
+.callout{margin:24px 0;padding:20px 22px;background:var(--paper2);border:1px dashed var(--line);border-radius:2px}
+.callout h4{margin:0 0 8px;font-size:15px;letter-spacing:.14em;color:var(--red)}
+.callout p:last-child{margin-bottom:0}
+ul,ol{margin:0 0 16px;padding-left:22px;color:var(--ink2)}li{margin-bottom:8px}
+table{width:100%;border-collapse:collapse;margin:14px 0 26px;font-size:15px;font-family:"Noto Sans SC",sans-serif}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top;color:var(--ink2)}
+th{background:#efe6d3;color:var(--ink);font-weight:500;letter-spacing:.06em}
+.step{counter-reset:s;list-style:none;padding:0}
+.step li{position:relative;padding-left:42px;margin-bottom:14px}
+.step li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:2px;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font-family:"Noto Sans SC",sans-serif;font-size:13px;text-align:center;line-height:26px}
+.foot{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--ink3);font-family:"Noto Sans SC",sans-serif;letter-spacing:.06em}
+.tag{display:inline-block;font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.14em;color:var(--red);border:1px solid var(--red);padding:1px 7px;border-radius:2px;margin-left:8px;vertical-align:middle}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="kicker">穿越指南 · 附录 · 工艺问答录</p>
+<h1>如何制作火药<small>第二十四题 · 一硝二磺三木炭：难在提纯，险在拌药</small></h1>
+<p class="dek">一句话答案：<b>硝石（硝酸钾）+ 硫磺 + 木炭，研细拌匀</b>。三样东西中，<b>硝最难找、也最难提纯</b>；木炭要用柳木烧的；硫磺要「去毒」。古人配的时候是一味「药」，用来放火、发烟、吓人，不是一上来就能炸。</p>
+
+<div class="rule"></div>
+
+<h2><span class="n">一 · 三味料</span></h2>
+<table>
+  <tr><th>料</th><th>是什么</th><th>哪里来</th><th>作用</th></tr>
+  <tr><td>硝（硝酸钾）</td><td>白色针状或粒状结晶，味咸而凉</td><td>老墙根、猪圈牛棚地下的「硝土」，熬硝所得</td><td>供氧，是火的「粮」</td></tr>
+  <tr><td>硫磺</td><td>黄色块状或粉末</td><td>天然硫磺矿、火山温泉边；或焙烧黄铁矿</td><td>降低着火点，烧得快</td></tr>
+  <tr><td>木炭</td><td>黑色、质轻，一敲有金属声</td><td>柳木、茄秆、杉木在土窑里「闷」成的炭</td><td>燃料</td></tr>
+</table>
+<p>《天工开物 · 火药料》：「凡火药以硝石、硫黄为主，草木灰为辅。硝性至阴，硫性至阳……」——古人用阴阳说它。</p>
+
+<h2><span class="n">二 · 熬硝</span>最费工夫的一步</h2>
+<ol class="step">
+  <li><b>刮硝土。</b>去老屋的墙根、厕所、牲畜棚的地面，刮下泛白的浮土（含硝石、盐和杂质）。</li>
+  <li><b>泡硝。</b>硝土装进缸里，加水反复淋洗、搅拌，滤出硝水。</li>
+  <li><b>熬。</b>把硝水倒进大锅熬，边熬边撇去浮沫；临干时加一点草木灰（提供钾）再熬。</li>
+  <li><b>结晶。</b>倒进瓦盆里放凉，盆底结出白色针状的硝晶——<b>硝石</b>。</li>
+  <li><b>提纯。</b>古法用萝卜或蛋清同煮再结晶，去掉盐分与杂质；越纯的硝，越白、越凉，火焰越旺。</li>
+</ol>
+<div class="callout">
+  <h4>火试：一撮硝盐，看火苗颜色<span class="tag">科普</span></h4>
+  <p>把一点点粉末撒到炭火上：<b>冒紫焰的是钾硝，冒黄焰的是钠盐（芒硝、食盐）</b>。硝土里常混着食盐，提不干净，火药就「潮」、就点不着——这就是《天工开物》里说的「硝性至阴」。</p>
+</div>
+
+<h2><span class="n">三 · 配比</span>从「药方」到「火药」</h2>
+<ul>
+  <li><b>宋《武经总要》</b>（1044 年）记了三种火药配方：毒药烟球、蒺藜火球、火炮。里面除了硝、硫、炭，还掺了桐油、沥青、黄蜡、巴豆、砒霜等——<b>硝大约占一半</b>，主要是放火、发烟、毒烟，不是爆炸。</li>
+  <li><b>后世口诀</b>「一硝二磺三木炭」：按份数说，硝最多、硫次之、炭最少；不同的书上比例略有出入，硫多了烧得快、炭多了只是烟。</li>
+  <li><b>明代「粒状火药」。</b>把配好的药粉加水拌成泥，压成饼、阴干，再捣碎筛成黄豆粒大小。颗粒比粉末烧得更稳、更有劲。</li>
+</ul>
+
+<h2><span class="n">四 · 拌药</span>最要命的一步</h2>
+<ol class="step">
+  <li><b>分开研。</b>硝、硫、炭各自单独磨成粉；硫要「去毒」——用油或水煮过。</li>
+  <li><b>用木、石器具。</b>不要用铁器砸、不要用石磨干碾（撞击生火花）。</li>
+  <li><b>加一点水。</b>把药粉拌成微微潮湿的「药泥」再和，防止一点火星点着整盆。</li>
+  <li><b>晒干、密封。</b>晒到干透，装陶瓷罐或油纸包；硝吸湿，要放在干燥处。</li>
+</ol>
+
+<div class="callout">
+  <h4>一句实话<span class="tag">科普</span></h4>
+  <p>火药是三味药，也是一味「夺命药」：拌药时一星火花、一小粒火星，都能让人脸手「开花」。<b>此篇只作历史知识，切勿照做</b>。真要接触，只能是远远看烟花匠人——而且必须是有官府许可的正经作坊。</p>
+</div>
+
+<h2><span class="n">五 · 小考三题</span></h2>
+<ol>
+  <li>「硝」从哪来？为什么熬制时要加草木灰？</li>
+  <li>《武经总要》里的火药，和后世「一硝二磺三木炭」有什么不同？</li>
+  <li>为什么拌药时要加一点水、避开铁器？</li>
+</ol>
+<p class="foot">《穿越指南》附录 · 工艺问答录 · 第二十四题 ｜ 参考：北宋《武经总要》、《天工开物 · 火药料》、明代火药记载 ｜ 答文为历史科普；现代请勿自行配制。</p>
+</div>
+<script>function skh(){try{parent.postMessage({type:'skill-height',h:document.documentElement.scrollHeight},'*')}catch(e){}}window.addEventListener('load',skh);window.addEventListener('resize',skh);</script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>如何发电与用电 · 工艺问答录</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Noto+Sans+SC:wght@300;400;500;700&display=swap">
+<style>
+:root{--paper:#f6f0e4;--paper2:#fbf7ee;--ink:#2a2320;--ink2:#4b413b;--ink3:#7d7168;--red:#a8412c;--blue:#2f5d62;--line:#d9cdb8;}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:"Noto Serif SC","Songti SC","STSong",serif;line-height:1.95;font-size:17px;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:64px 28px 96px}
+.kicker{font-family:"Noto Sans SC",sans-serif;font-size:12px;letter-spacing:.22em;color:var(--red);margin:18px 0 12px}
+h1{font-size:40px;line-height:1.25;margin:0 0 10px;letter-spacing:.06em;font-weight:900}
+h1 small{display:block;font-size:15px;font-weight:400;letter-spacing:.16em;color:var(--ink3);margin-top:10px;font-family:"Noto Sans SC",sans-serif}
+.dek{font-size:18px;color:var(--ink2);margin:18px 0 0;padding-left:16px;border-left:3px solid var(--red)}
+.rule{height:1px;background:var(--line);margin:34px 0}
+h2{font-size:24px;margin:46px 0 14px;letter-spacing:.06em;font-weight:700}
+h2 .n{font-family:"Noto Sans SC",sans-serif;font-size:13px;color:var(--red);letter-spacing:.16em;display:block;margin-bottom:6px;font-weight:500}
+h3{font-size:19px;margin:28px 0 10px;letter-spacing:.04em}
+p{margin:0 0 14px;color:var(--ink2)}b{color:var(--ink)}
+.quote{margin:18px 0;padding:16px 20px;background:var(--paper2);border-left:3px solid var(--blue);font-size:16px;color:var(--ink2)}
+.quote cite{display:block;font-style:normal;font-size:12px;letter-spacing:.12em;color:var(--ink3);margin-top:8px;font-family:"Noto Sans SC",sans-serif}
+.callout{margin:24px 0;padding:20px 22px;background:var(--paper2);border:1px dashed var(--line);border-radius:2px}
+.callout h4{margin:0 0 8px;font-size:15px;letter-spacing:.14em;color:var(--red)}
+.callout p:last-child{margin-bottom:0}
+ul,ol{margin:0 0 16px;padding-left:22px;color:var(--ink2)}li{margin-bottom:8px}
+table{width:100%;border-collapse:collapse;margin:14px 0 26px;font-size:15px;font-family:"Noto Sans SC",sans-serif}
+th,td{border:1px solid var(--line);padding:9px 12px;text-align:left;vertical-align:top;color:var(--ink2)}
+th{background:#efe6d3;color:var(--ink);font-weight:500;letter-spacing:.06em}
+.step{counter-reset:s;list-style:none;padding:0}
+.step li{position:relative;padding-left:42px;margin-bottom:14px}
+.step li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:2px;width:26px;height:26px;border-radius:50%;background:var(--red);color:#fff;font-family:"Noto Sans SC",sans-serif;font-size:13px;text-align:center;line-height:26px}
+.foot{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);font-size:13px;color:var(--ink3);font-family:"Noto Sans SC",sans-serif;letter-spacing:.06em}
+.tag{display:inline-block;font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.14em;color:var(--red);border:1px solid var(--red);padding:1px 7px;border-radius:2px;margin-left:8px;vertical-align:middle}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="kicker">穿越指南 · 附录 · 工艺问答录</p>
+<h1>如何发电与用电<small>第三十六题 · 电池、手摇机、电镀：电的时代没到，电的手艺可以先到</small></h1>
+<p class="dek">一句话答案：古代自己发电，天花板很低——<b>伏打电堆</b>能做出几伏、几毫安的直流电，<b>手摇磁石机</b>能打出火花，够做电解、电镀和演示，<b>带不动电灯和手机</b>。想长期有电，还是靠带过去的太阳能板、充电宝和手电；柴油机是「一次性豪赌」，油烧完就废。</p>
+<div class="rule"></div>
+
+<h2><span class="n">一 · 先说实话</span>能发的电，不等于能用的电</h2>
+<p>现代电器认三样东西：<b>电压对、频率对、接口对</b>。市电 220V 50Hz 交流；手机要 5V 直流、USB 口；手电里的锂电池要 3.7V。你自己搓出来的电，电压随转速乱跳，又没稳压、整流、限流，插上去轻则充不进，重则冒烟。所以第一步不是「怎么发」，而是「给什么用」——给一个小电解槽、一块电镀件，电就够；给手机和电灯，差的是整个工业链。</p>
+
+<h2><span class="n">二 · 最容易搓的电</span>伏打电堆（1800 年）</h2>
+<p>两种不同的金属插进盐水里，中间就有电压——这就是电池。伏打把铜片、锌片中间夹浸盐水的布片，一层层叠起来，做出了人类第一块电池。你没有锌片，可以用<b>铜 + 铁</b>：每对约 0.4–0.6 伏（铜 + 锌约 0.7–0.8 伏，但纯锌古代难找）。</p>
+<ol class="step">
+  <li><b>备料。</b>铜匠打薄铜片二三十片、铁匠打铁片二三十片，大小一致，巴掌大即可；粗布或厚纸，浸盐水（或醋）。</li>
+  <li><b>叠。</b>铜—布—铁—铜—布—铁……如此叠成一柱，用木夹板夹紧，不短路。</li>
+  <li><b>引线。</b>最上一片铜引出为「正极」，最下一片铁引出为「负极」，两根铜丝接出去。</li>
+  <li><b>测。</b>没有电压表，就用舌头轻碰两根线：发麻、有铁锈味，说明有电；或看电解槽冒不冒小泡。</li>
+</ol>
+<p>二十对叠起来能串出 8–10 伏的空载电压，<b>但电流只有几毫安、内阻又大</b>，一接负载就掉。用一会儿布干了、电极长锈、放出氢气，电就弱——要拆开、洗布、换新、刮电极。它能干活，但干不了重活。</p>
+
+<h2><span class="n">三 · 发电机</span>磁石、铜线、摇把</h2>
+<p>1831 年法拉第发现：磁铁和线圈相对运动，线圈里就会产生电流。转速越快、圈数越多、磁力越强，电压越高。搬到古代，四样东西都得凑：</p>
+<table>
+<thead><tr><th>部件</th><th>古代怎么解决</th><th>卡在哪</th></tr></thead>
+<tbody>
+<tr><td>磁铁</td><td>天然磁石（磁铁矿），或把铁针在磁石上顺一个方向反复摩擦磁化</td><td>磁力只有现代磁铁几十分之一，磁极不齐</td></tr>
+<tr><td>铜线</td><td>铜匠用拉丝板把铜条一遍遍拉细，拉到手粗、头发丝粗</td><td>越细越易断；绝缘是最大难题</td></tr>
+<tr><td>绝缘</td><td>丝线或棉线缠包，浸桐油、生漆、蜂蜡，晾干</td><td>缠不匀、浸不透就短路；耐热差</td></tr>
+<tr><td>转动与轴承</td><td>木轴、木架、手摇把或水轮带动</td><td>晃、摩擦大、转速不稳</td></tr>
+</tbody>
+</table>
+<p>做出来的东西长这样：木架上一块磁石固定，中间一个木线轴绕几百圈细铜线，摇把一转，线圈两头接出的铜丝靠近碰一下，会跳小火花。它发的是<b>交流电</b>，一圈正、一圈反；想变直流得加换向器（两片半圆铜片加电刷），手工做这个比绕线圈还难。所以别拿它接手机——<b>它只能证明「电来了」，不能稳定供电。</b></p>
+
+<h2><span class="n">四 · 更早的电</span>摩擦起电，拿来看不拿来用</h2>
+<p>电不一定是「电堆」打出来的。用丝绸反复摩擦琥珀、玻璃棒、硫磺块，都能起电，能吸起纸屑、小草梗；用一只玻璃瓶，内外贴锡箔、顶上插铜棒和铜球，就是「莱顿瓶」，能把电攒一下，再「啪」地放出火花。这套东西零成本、没危险，适合<b>当众演示、收徒弟、唬人</b>，但电压高、电流几乎为零，点不了多久的灯，也充不了手机。</p>
+
+<h2><span class="n">五 · 古代的电到底能干什么</span></h2>
+<table>
+<thead><tr><th>用途</th><th>难度</th><th>做法与实话</th></tr></thead>
+<tbody>
+<tr><td><b>电镀铜</b></td><td>可行，最划算</td><td>胆矾（石胆，硫酸铜）化水，铜片作正极、铁件作负极，伏打电堆 2–4 伏，浸半小时，铁件表面镀上一层红铜。可以给铜钱镀银、给铁器镀铜防锈。</td></tr>
+<tr><td><b>电解水演示</b></td><td>可行</td><td>两段炭条或细铜丝插入水里，滴几滴醋（别用食盐水，会出有毒的氯气），通电后一边冒氢、一边冒氧。氢气遇火会「噗」烧，只能做实验，不能当炉灶。</td></tr>
+<tr><td><b>电热</b></td><td>勉强</td><td>铜丝或铁丝通电会热，但没有镍铬电热丝，一热就氧化断；想靠它烧水做饭，不现实。</td></tr>
+<tr><td><b>电弧灯</b></td><td>难</td><td>两根碳棒碰一下再分开，能拉出极亮的弧光，但需要几十安的大电流——伏打电堆供不起，手摇机更不行。</td></tr>
+<tr><td><b>白炽灯</b></td><td>基本别想</td><td>要真空玻璃泡、碳丝、稳定电压；没有抽真空设备，碳丝几分钟就烧断。想「点灯」，用烛火、油灯，别跟电较劲。</td></tr>
+<tr><td><b>带手机/手电</b></td><td>不行</td><td>没稳压、没 5V 接口、没电池保护；现代充电器里那套芯片，才是最难造的东西。手机也没信号，只能看离线资料。</td></tr>
+</tbody>
+</table>
+
+<h2><span class="n">六 · 真要靠现代货</span>带什么最值</h2>
+<table>
+<thead><tr><th>带什么</th><th>能用多久</th><th>实话</th></tr></thead>
+<tbody>
+<tr><td>太阳能充电板 + 充电宝</td><td>板几年，电池几百次循环</td><td>100 瓦板，晴天中午前后一天约能发 0.4–0.5 度电，给一部 4000 毫安时手机（约 15 瓦时）充 10–20 次。怕摔、怕高温、怕潮；要带 MPPT 控制器和稳压模块，别直接接电池。这是最反脆弱的方案。</td></tr>
+<tr><td>手电 + 18650 电池</td><td>电池两三年，之后容量掉</td><td>锂电池自放电约每月 2–3%；带足可换的电池、充电器、备用灯珠。比「手摇发电手电」靠谱。</td></tr>
+<tr><td>干电池</td><td>5–10 年（别漏液）</td><td>别和金属混放，电池漏液会腐蚀手电。</td></tr>
+<tr><td>柴油发电机</td><td>油尽即废</td><td>柴油保质期约 6–12 个月，久了变质、堵油路；古代没有提炼柴油，你带多少烧多少。噪音大、冒烟，还招人围看。真要带，带一台小功率的 + 几桶油，只给急用。</td></tr>
+<tr><td>电棍</td><td>—</td><td>那是防身器具，不是电源。别拿它「发电」或对人乱试，只当最后的护身。
+
+</td></tr>
+</tbody>
+</table>
+
+<h2><span class="n">七 · 年代的边界</span></h2>
+<ul>
+  <li><b>磁与静电，古已有之。</b>《管子 · 地数》说「上有慈石者，其下有铜金」；东汉王充《论衡》记「顿牟掇芥，磁石引针」——琥珀摩擦吸草，磁石吸针；北宋沈括《梦溪笔谈》记磁偏角：「常微偏东，不全南也」。指南针宋代已用于航海。</li>
+  <li><b>电池要晚得多</b>：1800 年伏打电堆，1831 年法拉第发电机，1879 年爱迪生碳丝灯，1880 年代才有人家用电灯。你落在汉唐说「发电」，人们会以为是「雷法」。</li>
+  <li><b>材料</b>：铜丝、铁丝、生漆、桐油、硫磺、琉璃、磁石，古代都有；缺的是<b>漆包线的工艺、强磁铁、轴承、硅钢片、真空泵和稳压元件</b>，这五样才是工业的门槛。</li>
+</ul>
+
+<h2><span class="n">八 · 落地行动单</span></h2>
+<ol class="step">
+  <li>先决定用途：照明就用油灯蜡烛，别把电花在「点亮」上；电只做小件：电镀、电解演示。</li>
+  <li>做一块伏打电堆：铜片、铁片各 20 片，盐水布夹好，木夹板夹紧，先试电解水。</li>
+  <li>有铜匠、有磁石，再试手摇机：拉细铜丝、丝线缠包浸蜡、绕 300 圈，配磁石，摇出火花。</li>
+  <li>电镀用胆矾水，铜片接正、铁件接负，2–4 伏，半小时看结果。</li>
+  <li>把带过去的太阳能板架在屋顶，白天充电，晚上用；所有电池远离火和水。</li>
+  <li>不做的三件事：不电解食盐水、不湿手碰线、不拿自制电往人身上试。</li>
+</ol>
+
+<h2><span class="n">九 · 小考三题</span></h2>
+<ol>
+  <li>伏打电堆用了铜片和铁片，为什么它电压有了、电流却很小？</li>
+  <li>手摇磁石发电机为什么不能直接给手机充电？差哪三样东西？</li>
+  <li>为什么书里说电镀是「最划算」的古代用电？电镀用的胆矾水有什么危险？</li>
+</ol>
+<p class="foot">《穿越指南》附录 · 工艺问答录 · 第三十六题 ｜ 参考：伏打、法拉第、爱迪生电学史；《管子 · 地数》、《论衡 · 乱龙》、《梦溪笔谈》 ｜ 答文为科普写作，以所在年代为准。</p>
+</div>
+<script>function skh(){try{parent.postMessage({type:'skill-height',h:document.documentElement.scrollHeight},'*')}catch(e){}}window.addEventListener('load',skh);window.addEventListener('resize',skh);</script>
+</body>
+</html>

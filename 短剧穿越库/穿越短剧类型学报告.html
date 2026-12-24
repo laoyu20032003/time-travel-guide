@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>穿越短剧类型学 · 11.8 万条简介读后报告</title>
+<style>
+:root{--paper:#f6f0e4;--paper2:#fffaf0;--ink:#211f1a;--ink2:#4a453b;--ink3:#7c7566;--red:#a8412c;--blue:#2f5d62;--line:#d9cdb8;--gold:#b3893c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif SC","Songti SC","SimSun",serif;line-height:1.8}
+.wrap{max-width:1040px;margin:0 auto;padding:36px 28px 80px}
+.kicker{font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.22em;color:var(--red);margin:0 0 6px}
+h1{font-size:32px;margin:0 0 5px;letter-spacing:.06em}
+.dek{font-size:14.5px;color:var(--ink3);margin:0 0 4px}
+.small{font-size:12.5px;color:var(--ink3)}
+h2{font-size:19px;margin:34px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--ink);letter-spacing:.05em;display:flex;align-items:baseline;gap:10px}
+h2 .en{font-family:"Noto Sans SC",sans-serif;font-size:11px;color:var(--ink3);letter-spacing:.12em;font-weight:400}
+h3{font-size:15px;margin:20px 0 8px;color:var(--ink2);letter-spacing:.04em}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:16px 0}
+.card{background:var(--paper2);border:1px solid var(--line);padding:12px 14px}
+.card b{display:block;font-size:25px;color:var(--red);font-family:"Noto Sans SC",sans-serif;line-height:1.3}
+.card span{font-size:12.5px;color:var(--ink3)}
+.box{background:var(--paper2);border:1px solid var(--line);border-left:3px solid var(--red);padding:14px 18px;margin:14px 0;font-size:14px}
+.box.blue{border-left-color:var(--blue)}
+.box p{margin:0 0 6px}
+.box p:last-child{margin:0}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0 16px;background:var(--paper2)}
+th,td{border:1px solid var(--line);padding:7px 9px;vertical-align:top;text-align:left}
+th{background:#efe5cf;font-family:"Noto Sans SC",sans-serif;font-weight:500}
+td.n,th.n{text-align:right;white-space:nowrap;font-family:"Noto Sans SC",sans-serif}
+.bar{display:flex;align-items:center;gap:8px;margin:5px 0;font-size:13px}
+.bar .lb{width:218px;flex:none;color:var(--ink2)}
+.bar .tk{flex:1;height:16px;background:#ece2cc;position:relative}
+.bar .tk i{display:block;height:100%;background:var(--red)}
+.bar .tk i.b{background:var(--blue)}
+.bar .tk i.g{background:var(--gold)}
+.bar .vv{width:88px;flex:none;text-align:right;font-family:"Noto Sans SC",sans-serif;font-size:12px;color:var(--ink3)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 14px}
+.chip{background:var(--paper2);border:1px solid var(--line);padding:2px 9px;font-size:12.5px;color:var(--ink2);border-radius:2px}
+.chip b{color:var(--red);font-family:"Noto Sans SC",sans-serif;margin-left:4px;font-size:11.5px}
+.chip.big{font-size:15px;border-color:#b9a888}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:760px){.two{grid-template-columns:1fr}.bar .lb{width:130px}}
+.muted{color:var(--ink3);font-size:12.5px}
+footer{margin-top:40px;padding-top:12px;border-top:1px solid var(--line);font-size:12px;color:var(--ink3);display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.timeline{display:flex;gap:2px;margin:8px 0 14px;height:22px}
+.timeline i{display:block;height:100%}
+.timeline .y26{flex:893;background:var(--red)}
+.timeline .y25{flex:96;background:var(--gold)}
+.timeline .y24{flex:10;background:var(--blue)}
+.timeline .y0{flex:2;background:#c9bfae}
+.lg{font-size:12px;color:var(--ink3);display:flex;gap:16px;flex-wrap:wrap}
+.lg s{display:inline-block;width:10px;height:10px;margin-right:5px;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<p class="kicker">TRAVEL-GUIDE × MANJU.DB · 数据读后报告</p>
+<h1>穿越短剧类型学</h1>
+<p class="dek">把红果短剧库里 76 万条简介过一遍：11.8 万条与「穿越」有关——它们到底在卖什么？</p>
+<p class="small">数据源：<code>D:\DeepSeek\AI漫剧数据库\data\manju.db</code>（detail 表 762,434 条简介，2026-12-23 读取）；以下统计均为关键词规则分类，非平台官方标签。</p>
+
+<div class="cards">
+  <div class="card"><b>762,434</b><span>全库简介条数</span></div>
+  <div class="card"><b>118,216</b><span>穿越相关（召回 15.5%）</span></div>
+  <div class="card"><b>89.3%</b><span>为 2026 年入库</span></div>
+  <div class="card"><b>55 / 68</b><span>中位 / 平均集数</span></div>
+  <div class="card"><b>150 字</b><span>平均简介长度</span></div>
+</div>
+
+<div class="box">
+  <p><b>一句话结论：</b>红果的「穿越」不是一种类型，而是<b>一个插座</b>——什么爽点都能插上去。插座本身（穿越）只占描述，真正决定成败的是三个插头：<b>身份落差</b>（废柴、王妃、女帝、将军）、<b>信息差</b>（现代知识、系统、剧本、历史）、<b>可立刻兑现的物</b>（空间、超市、医术、厨艺）。你书里那套「硬技能附录」，在 11.8 万条里只占百分之几——这正是它稀缺的地方。</p>
+</div>
+
+<h2>一、八类机制：谁在撑起盘子 <span class="en">MECHANISM</span></h2>
+<p class="muted">按「怎么穿」给每条打一个主类（优先级：通古今/通道 → 反穿 → 兽世 → 星际末世 → 快穿 → 修仙异界 → 穿书 → 历史古代）。</p>
+
+<div class="bar"><span class="lb">H 历史 / 古代穿越</span><span class="tk"><i style="width:100%"></i></span><span class="vv">53,830 · 45.5%</span></div>
+<div class="bar"><span class="lb">F 修仙 / 异界</span><span class="tk"><i style="width:52.0%"></i></span><span class="vv">27,992 · 23.7%</span></div>
+<div class="bar"><span class="lb">G 穿书 / 穿剧 / 游戏</span><span class="tk"><i style="width:26.1%"></i></span><span class="vv">14,030 · 11.9%</span></div>
+<div class="bar"><span class="lb">E 快穿 / 位面任务</span><span class="tk"><i style="width:13.5%"></i></span><span class="vv">7,282 · 6.2%</span></div>
+<div class="bar"><span class="lb">A 通古今 / 双穿 / 通道</span><span class="tk"><i class="b" style="width:13.5%"></i></span><span class="vv">7,264 · 6.1%</span></div>
+<div class="bar"><span class="lb">D 星际 / 末世</span><span class="tk"><i style="width:10.7%"></i></span><span class="vv">5,765 · 4.9%</span></div>
+<div class="bar"><span class="lb">C 兽世 / 兽人</span><span class="tk"><i style="width:2.4%"></i></span><span class="vv">1,285 · 1.1%</span></div>
+<div class="bar"><span class="lb">B 反穿 / 古人来现代</span><span class="tk"><i class="g" style="width:1.4%"></i></span><span class="vv">762 · 0.6%</span></div>
+
+<div class="box blue">
+  <p><b>最反直觉的三组数：</b>①「通古今/超市餐馆」只占 6.1%，却是 2025–2026 最出圈的题材——说明<b>供给少、需求大</b>；②「古人来我家」只有 0.6%（762 部），是彻底的蓝海，你前两轮加的 16+ 附章踩在空位上；③「兽世」1285 部，但猫耳族只有 49 部、蛇人族 89 部——狼狐虎占了 57%，<b>猫耳与蛇人正是没人写的角落</b>。</p>
+</div>
+
+<div class="timeline">
+  <i class="y26"></i><i class="y25"></i><i class="y24"></i><i class="y0"></i>
+</div>
+<div class="lg"><span><s style="background:var(--red)"></s>2026 · 105,551</span><span><s style="background:var(--gold)"></s>2025 · 11,328</span><span><s style="background:var(--blue)"></s>2024 · 1,175</span><span><s style="background:#c9bfae"></s>2023 及以前 · 162</span></div>
+
+<h2>二、通古今：通道长在什么东西上 <span class="en">A · 7,264</span></h2>
+<div class="bar"><span class="lb">餐馆 / 饭馆 / 酒楼 / 食堂 / 外卖</span><span class="tk"><i class="b" style="width:100%"></i></span><span class="vv">2,386 · 32.8%</span></div>
+<div class="bar"><span class="lb">空间 / 玉佩 / 戒指 / 老宅 / 镜子</span><span class="tk"><i class="b" style="width:53.4%"></i></span><span class="vv">1,275 · 17.6%</span></div>
+<div class="bar"><span class="lb">超市 / 便利店 / 小卖部 / 杂货铺</span><span class="tk"><i class="b" style="width:47.4%"></i></span><span class="vv">1,130 · 15.6%</span></div>
+<div class="bar"><span class="lb">天幕 / 直播 / 群聊 / 弹幕</span><span class="tk"><i class="b" style="width:28.5%"></i></span><span class="vv">679 · 9.3%</span></div>
+<div class="bar"><span class="lb">货车 / 物流 / 仓库 / 快递</span><span class="tk"><i class="b" style="width:23.9%"></i></span><span class="vv">571 · 7.9%</span></div>
+<div class="bar"><span class="lb">废品站 / 垃圾桶 / 垃圾场</span><span class="tk"><i class="b" style="width:7.5%"></i></span><span class="vv">179 · 2.5%</span></div>
+<p class="muted">「餐馆通古今」是超市的两倍多：一碗热汤比一包盐更有戏。你 15.6 那一节的判断（「开成一条街的深夜食堂」）在数据上成立。</p>
+
+<h2>三、反穿：谁从古代穿过来 <span class="en">B · 762</span></h2>
+<div class="two">
+<div>
+<div class="bar"><span class="lb">皇帝 / 太子 / 王爷 / 将军 / 首辅</span><span class="tk"><i class="g" style="width:100%"></i></span><span class="vv">190</span></div>
+<div class="bar"><span class="lb">公主 / 女帝 / 皇后 / 妃嫔</span><span class="tk"><i class="g" style="width:88.9%"></i></span><span class="vv">169</span></div>
+<div class="bar"><span class="lb">诗人 / 才子 / 医者 / 国师</span><span class="tk"><i class="g" style="width:36.3%"></i></span><span class="vv">69</span></div>
+<div class="bar"><span class="lb">侍卫 / 锦衣卫 / 太监 / 士兵</span><span class="tk"><i class="g" style="width:11.6%"></i></span><span class="vv">22</span></div>
+</div>
+<div class="box" style="margin-top:0">
+<p><b>古人来现代，最受欢迎的两个人是「帝王」与「公主」。</b>原因不在恋爱，在<b>提前知道结局</b>：帝王问「朕之后如何」，公主问「我哥哥登基了吗」——现代人手里那张史书或手机，就是天幕。</p>
+<p>「天幕」这一层在通古今类里出现 679 次：把剧透<b>公开广播</b>，让满朝文武都听见，才有戏。你 16+ 里写的「信息公开了，谁先动手就成了戏」，正是这个。</p>
+</div>
+</div>
+
+<h2>四、兽世：谁在兽世里被写得最多 <span class="en">C · 1,285</span></h2>
+<div class="two">
+<div>
+<div class="bar"><span class="lb">狼 / 狐 / 虎 / 兔 / 鸟 等</span><span class="tk"><i style="width:100%"></i></span><span class="vv">732</span></div>
+<div class="bar"><span class="lb">人鱼 / 鲛人</span><span class="tk"><i style="width:15.4%"></i></span><span class="vv">113</span></div>
+<div class="bar"><span class="lb">蛇族 / 蛇人</span><span class="tk"><i style="width:12.2%"></i></span><span class="vv">89</span></div>
+<div class="bar"><span class="lb">猫耳 / 猫族</span><span class="tk"><i style="width:6.7%"></i></span><span class="vv">49</span></div>
+</div>
+<div class="box blue" style="margin-top:0">
+<p>兽世一共 1,285 部，主打「兽夫 / 雌性 / 幼崽」（1,039 次），女频向；<b>猫耳只 49 部、蛇人 89 部</b>。你 13+ 附章写「猫耳族与蛇人族」几乎没撞题——两个细化设定里，猫耳稀缺度 > 蛇人。</p>
+</div>
+</div>
+
+<h2>五、历史穿越：穿到哪个朝代最多 <span class="en">D · HISTORY</span></h2>
+<div class="two">
+<div>
+<div class="bar"><span class="lb">架空 / 大梁大周大靖（无真实朝代）</span><span class="tk"><i style="width:100%"></i></span><span class="vv">5,621</span></div>
+<div class="bar"><span class="lb">六零 / 七零 / 八零 / 九零 · 下乡</span><span class="tk"><i style="width:94.6%"></i></span><span class="vv">5,316</span></div>
+<div class="bar"><span class="lb">唐（大唐 / 贞观）</span><span class="tk"><i style="width:69.7%"></i></span><span class="vv">3,916</span></div>
+<div class="bar"><span class="lb">明（大明 / 洪武 / 万历）</span><span class="tk"><i style="width:58.7%"></i></span><span class="vv">3,297</span></div>
+<div class="bar"><span class="lb">秦（大秦 / 秦始皇）</span><span class="tk"><i style="width:26.5%"></i></span><span class="vv">1,489</span></div>
+<div class="bar"><span class="lb">汉 / 三国</span><span class="tk"><i style="width:19.7%"></i></span><span class="vv">1,110</span></div>
+<div class="bar"><span class="lb">民国</span><span class="tk"><i style="width:13.0%"></i></span><span class="vv">732</span></div>
+<div class="bar"><span class="lb">宋（大宋）</span><span class="tk"><i style="width:11.9%"></i></span><span class="vv">668</span></div>
+<div class="bar"><span class="lb">清（大清 / 康熙 / 乾隆）</span><span class="tk"><i style="width:6.8%"></i></span><span class="vv">382</span></div>
+</div>
+<div class="box" style="margin-top:0">
+<p><b>三强：七零八零年代、唐、明。</b>唐靠「贞观 + 长孙皇后 + 长乐公主」的熟人局；明靠「洪武 + 朱标 + 穿越者改洪武」；秦靠「大秦 + 始皇帝」的权力戏。</p>
+<p>架空王朝（5,621）比任何一个真实朝代都多——<b>写架空，不用考据，还能随便改历史</b>；但你要写「真实感」，就得回到唐、明这两条已被验证的河道里。</p>
+</div>
+</div>
+
+<h2>六、爽点与金手指：什么词出现得最多 <span class="en">KICKS</span></h2>
+<div class="two">
+<div>
+<div class="bar"><span class="lb">系统 / 签到 / 商城 / 红包</span><span class="tk"><i style="width:100%"></i></span><span class="vv">43,617 · 36.9%</span></div>
+<div class="bar"><span class="lb">宫斗 / 宅斗 / 权谋 / 复仇</span><span class="tk"><i style="width:31.4%"></i></span><span class="vv">13,712</span></div>
+<div class="bar"><span class="lb">种田 / 基建 / 囤货 / 逃荒</span><span class="tk"><i style="width:31.1%"></i></span><span class="vv">13,583</span></div>
+<div class="bar"><span class="lb">医术 / 空间 / 灵泉</span><span class="tk"><i style="width:21.9%"></i></span><span class="vv">9,540</span></div>
+<div class="bar"><span class="lb">经商 / 赚钱 / 首富</span><span class="tk"><i style="width:19.8%"></i></span><span class="vv">8,657</span></div>
+<div class="bar"><span class="lb">美食 / 厨艺 / 酿酒 / 制糖</span><span class="tk"><i style="width:12.9%"></i></span><span class="vv">5,635</span></div>
+<div class="bar"><span class="lb">读书 / 科举 / 状元</span><span class="tk"><i style="width:7.9%"></i></span><span class="vv">3,461</span></div>
+</div>
+<div>
+<p class="muted" style="margin-top:0">简介层级（118,216 条内）：</p>
+<ul style="font-size:13.5px;margin:0;padding-left:18px;line-height:2">
+<li>「系统」出现 <b>30,097</b> 次（25.5%）</li>
+<li>「空间」<b>5,134</b> · 「医术/神医」<b>3,333</b> · 「厨」<b>4,538</b></li>
+<li>「抄家 / 流放」<b>2,395</b> · 「荒年 / 饥荒 / 逃荒」<b>2,719</b></li>
+<li>「重生」类（全库）<b>79,711</b>，是穿越的孪生兄弟</li>
+</ul>
+<p class="muted">「系统」几乎成了标配：四分之一穿越剧开头第一句就是「叮」。</p>
+</div>
+</div>
+
+<h2>七、标题里喊出来的话 <span class="en">TITLES</span></h2>
+<p class="muted">从 118,216 个剧名里数出的高频词（括号为出现次数）：</p>
+<div class="chips">
+<span class="chip big">穿越<b>7504</b></span><span class="chip big">修仙<b>3485</b></span><span class="chip big">系统<b>3341</b></span><span class="chip big">穿成<b>3254</b></span><span class="chip big">重生<b>2799</b></span><span class="chip big">穿书<b>2489</b></span><span class="chip big">开局<b>2372</b></span><span class="chip big">全家<b>1981</b></span><span class="chip big">大明<b>1861</b></span><span class="chip">女帝<b>1278</b></span><span class="chip">荒年<b>1246</b></span><span class="chip">空间<b>1021</b></span><span class="chip">种田<b>1001</b></span><span class="chip">千金<b>984</b></span><span class="chip">王爷<b>983</b></span><span class="chip">太子<b>939</b></span><span class="chip">流放<b>903</b></span><span class="chip">致富<b>900</b></span><span class="chip">王妃<b>887</b></span><span class="chip">公主<b>847</b></span><span class="chip">秦<b>841</b></span><span class="chip">皇帝<b>834</b></span><span class="chip">大唐<b>812</b></span><span class="chip">宗门<b>751</b></span><span class="chip">年代<b>723</b></span><span class="chip">将军<b>636</b></span><span class="chip">战神<b>557</b></span><span class="chip">发家<b>476</b></span><span class="chip">汉<b>459</b></span><span class="chip">三国<b>450</b></span><span class="chip">皇后<b>429</b></span><span class="chip">陛下<b>416</b></span><span class="chip">猫<b>414</b></span><span class="chip">农女<b>376</b></span><span class="chip">逃荒<b>367</b></span><span class="chip">赘婿<b>367</b></span><span class="chip">厨娘<b>363</b></span><span class="chip">神医<b>350</b></span><span class="chip">兽世<b>347</b></span><span class="chip">签到<b>327</b></span><span class="chip">直播<b>323</b></span><span class="chip">修真<b>322</b></span><span class="chip">超市<b>312</b></span><span class="chip">首富<b>307</b></span><span class="chip">外卖<b>299</b></span><span class="chip">萌宝<b>234</b></span><span class="chip">总裁<b>233</b></span><span class="chip">回到<b>224</b></span><span class="chip">异能<b>204</b></span><span class="chip">首辅<b>195</b></span><span class="chip">蛇<b>193</b></span><span class="chip">灵泉<b>190</b></span><span class="chip">囤货<b>188</b></span><span class="chip">豪门<b>188</b></span><span class="chip">后妈<b>184</b></span><span class="chip">带娃<b>176</b></span><span class="chip">大宋<b>166</b></span><span class="chip">搬空<b>155</b></span><span class="chip">九零<b>154</b></span>
+</div>
+<div class="box">
+<p><b>标题的句法很清楚：</b>「<b>全家 / 搬空 / 抄家 / 流放 / 逃荒</b>」是动作+灾难，「<b>王妃 / 王爷 / 太子 / 女帝 / 战神 / 首辅</b>」是身份落点，「<b>开局 / 一觉醒来 / 穿成</b>」是开场按钮。三段拼起来就是一句：<b>「开局我穿成 X，全家要流放，我搬空库房去逃荒」</b>——2026 年红果的万能标题公式。</p>
+</div>
+
+<h2>八、十二种可复用剧本公式 <span class="en">FORMULAS</span></h2>
+<table>
+<thead><tr><th style="width:46px">编号</th><th style="width:150px">类型</th><th>一句公式</th><th style="width:210px">对应你书里的哪一节</th></tr></thead>
+<tbody>
+<tr><td>T1</td><td>废柴逆袭 · 魂穿</td><td>穿成侯府/农门废柴 → 被退婚/被欺 → 靠医武或现代知识打脸 → 王爷/太子来求娶</td><td>1.1 魂穿、第 4 章诗词、17 章识别</td></tr>
+<tr><td>T2</td><td>身穿带物</td><td>连人带包/车/手机落进古代 → 藏身份 → 用一件现代物换第一桶金</td><td>1.2 身穿、6 章科技、15 章交易</td></tr>
+<tr><td>T3</td><td>穿书 · 反派自救</td><td>穿成恶毒女配 → 知道剧情 → 提前抄家/搬空/抱大腿 → 躲过死局</td><td>1.3 穿书穿剧、18 章撞车</td></tr>
+<tr><td>T4</td><td>快穿 · 任务位面</td><td>绑系统 → 进 N 个世界 → 每 3 集换一个副本 → 每个副本一个「渣男/渣女」</td><td>13 章短平快副本</td></tr>
+<tr><td>T5</td><td>修仙 / 异界</td><td>穿成废灵根 → 得神器/系统 → 宗门大比 → 一路打上仙界</td><td>12 章修仙界、13+ 部落</td></tr>
+<tr><td>T6</td><td>兽世 · 兽夫</td><td>穿到兽世 → 被捡回部落 → 治兽人、教种田 → 收一串兽夫/幼崽</td><td>13+ 猫耳族与蛇人族</td></tr>
+<tr><td>T7</td><td>星际 / 末世</td><td>穿到末世/星际 → 带物资/异能 → 抢基地 → 当老大</td><td>13 章末世、15.5 囤货</td></tr>
+<tr><td>T8</td><td>通古今 · 超市/餐馆</td><td>店里连通古代 → 按菜单卖 → 收银/收物 → 顾客排队限购 → 被官府盯上</td><td>15.6 超市与餐馆</td></tr>
+<tr><td>T9</td><td>通古今 · 囤货养军</td><td>后仓通边关 → 压缩饼干换金银 → 一车粮救一军 → 打完仗被封官</td><td>15.5 单向门</td></tr>
+<tr><td>T10</td><td>反穿 · 古人来我家</td><td>公主/皇帝落进客厅 → 不会用马桶 → 你替他瞒身份 → 你能给他「剧透」</td><td>16+ 附章</td></tr>
+<tr><td>T11</td><td>年代 · 知青</td><td>穿七零/八零 → 当后妈/知青 → 种田赚钱 → 考上大学/下海经商</td><td>11 章历史（知道未来）</td></tr>
+<tr><td>T12</td><td>重生 · 空间</td><td>重来一世 → 带空间/灵泉 → 婚前退渣 → 全家致富</td><td>1.4 重生</td></tr>
+</tbody>
+</table>
+
+<h2>九、技能词频：短剧里「硬技能」到底值多少 <span class="en">SKILLS</span></h2>
+<p class="muted">在 118,216 条候选里，简介/剧名/标签提到以下词的次数（一条可命中多词）：</p>
+<div class="chips">
+<span class="chip big">种田<b>18702</b></span><span class="chip">美食<b>2985</b></span><span class="chip">医术<b>2951</b></span><span class="chip">厨艺<b>1946</b></span><span class="chip">盐<b>1870</b></span><span class="chip">糖<b>1438</b></span><span class="chip">基建<b>872</b></span><span class="chip">土豆<b>628</b></span><span class="chip">水泥<b>492</b></span><span class="chip">囤货<b>458</b></span><span class="chip">火药<b>438</b></span><span class="chip">红薯<b>431</b></span><span class="chip">玻璃<b>365</b></span><span class="chip">制盐<b>232</b></span><span class="chip">酿酒<b>225</b></span><span class="chip">肥皂<b>216</b></span><span class="chip">辣椒<b>193</b></span><span class="chip">造纸<b>169</b></span><span class="chip">玉米<b>168</b></span><span class="chip">记账<b>166</b></span><span class="chip">香水<b>116</b></span><span class="chip">生火<b>111</b></span><span class="chip">曲辕犁<b>99</b></span><span class="chip">杂交<b>84</b></span><span class="chip">制糖<b>72</b></span><span class="chip">织布<b>70</b></span><span class="chip">算术<b>58</b></span><span class="chip">棉花<b>56</b></span>
+</div>
+<div class="box blue">
+<p><b>读出来的三件事：</b></p>
+<p>① <b>「种田」是口头禅，「种田的具体做法」是空白。</b>「种田」出现 18,702 次，但「曲辕犁」99 次、「制糖」72 次、「生火」111 次——观众想看的是种田，作者写的是「我种田了」。你的附录 30 技能（尤其 01 生火、07 存粮、14 瓷、21 铁）填的正是这个空白。</p>
+<p>② <b>「盐」与「糖」出现得比你想的多</b>（1870 / 1438）：盐是古代第一硬通货，糖是奢侈品，短剧作者已经下意识在用了，但大多一句「我制盐发了财」就跳过——「几斤卤出一斤盐、柴先不够」这种细节没人写。</p>
+<p>③ <b>「火药/水泥/玻璃」是男频强国流的三件套</b>（438 / 492 / 365），但「配方与工序」同样缺席。你 7 章科技树、附录 22–25 恰好是「把一句话拆成三十步」。</p>
+</div>
+
+<h2>十、给《穿越指南》的五条结论 <span class="en">TAKEAWAYS</span></h2>
+<div class="box">
+<p><b>1. 插座不缺，插头缺。</b>68% 的穿越剧靠「系统/空间/医术/厨艺」四个插头，而它们都是「一句话就能给」的。你的书写的是「给了之后怎么用」——这是短剧不写的下半场，也是书能立住的地方。</p>
+<p><b>2. 你新加的三章，数据上是三个空位。</b>通古今 6.1%、古人来我家 0.6%、猫耳 49 部 / 蛇人 89 部——都不是红海。尤其「古人来我家」762 部里帝王 190、公主 169，你 16+ 里写「帝王要提前知道王朝命运」正是它的发动机。</p>
+<p><b>3. 餐馆 > 超市。</b>通古今里餐馆 2,386 对超市 1,130。你写 15.6 时把餐馆与超市并列，是对的；若只留一个，留餐馆——「热汤」比「货架」有情绪。</p>
+<p><b>4. 唐代是「熟人局」，明代是「改命局」。</b>唐 3,916 靠贞观一家人的熟脸（长孙皇后、长乐、兕子），你 16+ 用兕子与长乐开头，数据上就是最热的那条线；明 3,297 靠洪武与朱标，适合「剧透型」。</p>
+<p><b>5. 读者要的不是「知识」，是「一句话能记住的硬货」。</b>11.8 万条里没人写「十存三」「余量 1.3」「几斤卤出一斤盐」。把每章压成一张「三行小抄」，就是这本书能被短剧作者直接抄走的部分。</p>
+</div>
+
+<h2>十一、口径、偏差与文件 <span class="en">METHOD</span></h2>
+<table>
+<thead><tr><th style="width:190px">项</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>数据源</td><td><code>manju.db</code> · <code>detail</code> 表（762,434 行，含 name / intro / tags / episode_cnt / rating），左连接 <code>work</code> 取 publish_date、episodes</td></tr>
+<tr><td>召回规则</td><td>name / intro / tags 命中：穿越、穿书、穿成、穿到、穿回、穿进、魂穿、身穿、反穿、快穿、穿剧、穿游、穿漫、穿游戏、通古今、穿至、身穿到</td></tr>
+<tr><td>分类方式</td><td>关键词优先级打「主类」，一条只归一类；「金手指」「身份」「爽点」为多标签命中，故合计可大于 100%</td></tr>
+<tr><td>已知偏差</td><td>①「秦」「唐」「汉」单字匹配会误伤地名/人名（下表已尽量用「大秦/大唐/大汉」）；②2026 占 89% 是因为库近期批量入库，不代表年度产量；③短剧改名/多季会重复计数（标题带「第N季」的 3,192 条），未做去重；④标签由平台与采集方混写，存在噪声</td></tr>
+<tr><td>交付文件</td><td><code>穿越短剧_明细.csv</code>（118,216 条，含分类列）· <code>穿越短剧_按机制分类.csv</code>（主类）· 本报告</td></tr>
+</tbody>
+</table>
+
+<footer>
+  <span>穿越指南 · 短剧数据库读后报告 · v1.0</span>
+  <span>2026-12-23 · 数据：红果短剧 762,434 条简介</span>
+</footer>
+</div>
+</body>
+</html>

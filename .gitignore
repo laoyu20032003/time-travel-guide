@@ -1,0 +1,10 @@
+# Local build outputs and editor junk
+*.pdf
+*.backup-*.html
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# PDF build temp folders
+pdfcheck*/
