@@ -535,7 +535,7 @@ def merge_pdfs(
 
     merged.set_metadata({
         "title": "穿越指南 · 第 0.3 版",
-        "author": "佚名",
+        "author": "穿越仙人（715131524@qq.com）",
         "subject": "穿越生存手册（A4 打印版）",
         "creator": "build_pdf.py",
         "producer": "Playwright Chromium + PyMuPDF",
