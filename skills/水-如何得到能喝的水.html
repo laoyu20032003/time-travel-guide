@@ -117,6 +117,6 @@ th{background:#efe6d3;color:var(--ink);font-weight:500;letter-spacing:.06em}
 <p class="foot">《穿越指南》附录 · 工艺问答录 · 第三题 ｜ 参考：《天工开物》、《调燮类编》、《涌幢小品》、《养生要集》、《本草纲目》、《申报》旧闻 ｜ 答文为科普写作，以当地材料与年代为准。</p>
 
 </div>
-<script>function skh(){try{parent.postMessage({type:'skill-height',h:document.documentElement.scrollHeight},'*')}catch(e){}}window.addEventListener('load',skh);window.addEventListener('resize',skh);</script>
+<script>function skh(){try{parent.postMessage({type:'skill-height',h:Math.ceil((document.querySelector('.wrap')||document.body).getBoundingClientRect().height)},'*')}catch(e){}}window.addEventListener('load',skh);window.addEventListener('resize',skh);</script>
 </body>
 </html>
