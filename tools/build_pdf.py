@@ -11,7 +11,7 @@
 
 用法：
   python tools/build_pdf.py
-  python tools/build_pdf.py --input index.html --output 穿越指南-v0.3.pdf
+  python tools/build_pdf.py --input index.html --output 穿越指南-v0.4.pdf
   python tools/build_pdf.py --no-embeds          # 只打印正文，不含报告与技能卡
   python tools/build_pdf.py --no-page-numbers    # 不加页码
   python tools/build_pdf.py --no-outline         # 不生成 PDF 书签
@@ -42,7 +42,7 @@ except ImportError as exc:  # pragma: no cover
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 DEFAULT_INPUT = ROOT / "index.html"
-DEFAULT_OUTPUT = ROOT / "穿越指南-v0.3.pdf"
+DEFAULT_OUTPUT = ROOT / "穿越指南-v0.4.pdf"
 
 A4_MARGIN = {"top": "16mm", "bottom": "18mm", "left": "17mm", "right": "17mm"}
 
@@ -308,6 +308,7 @@ MAIN_PREPARE_JS = r"""
     .filter((el) => el.id !== "p-db" && !el.id.startsWith("p-sk"))
     .map((el) => {
       const id = el.id;
+      const isChapter = el.classList.contains("chapter-view");
       let title = "";
       if (id === "p-cover") {
         title = "封面";
@@ -316,13 +317,13 @@ MAIN_PREPARE_JS = r"""
       } else {
         const h = el.querySelector("h2.title") || el.querySelector(".ch-head h3") || el.querySelector("h1");
         title = h ? (h.innerText || "").trim() : "";
-        if (/^p-ch/.test(id)) {
+        if (isChapter) {
           const numEl = el.querySelector(".ch-num");
-          const num = numEl ? (numEl.innerText || "").trim() : id.replace("p-ch", "");
+          const num = numEl ? (numEl.innerText || "").trim() : "";
           title = (num.padStart(2, "0") + " " + title).trim();
         }
       }
-      return { id, title };
+      return { id, title, is_chapter: isChapter };
     });
 
   // 报告和 39 张技能卡是独立 HTML，稍后单独打印再合并；主稿里先移除，避免出现空页。
@@ -442,7 +443,7 @@ def make_outline(doc, main_pages: int, sections: list[dict], embed_marks: list[t
             page = _find_text_page(doc, "附录 · 工艺问答录", cursor + 1, main_pages)
         else:
             start = cursor
-            if sid.startswith("p-ch") and index_end >= 0:
+            if sec.get("is_chapter") and index_end >= 0:
                 start = max(start, index_end + 1)
             page = _find_text_page(doc, title, start, main_pages)
         if page < 0:
@@ -534,7 +535,7 @@ def merge_pdfs(
         toc = []
 
     merged.set_metadata({
-        "title": "穿越指南 · 第 0.3 版",
+        "title": "穿越指南 · 第 0.4 版",
         "author": "穿越仙人（715131524@qq.com）",
         "subject": "穿越生存手册（A4 打印版）",
         "creator": "build_pdf.py",

@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>穿越指南 · 第 0.4 版 · 全本（数据补遗卷）</title>
+<link href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;500;600;700;900&amp;family=Noto+Sans+SC:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<style>
+:root{
+  --paper:#f3eddd;
+  --paper-2:#e9e0c8;
+  --side:#f8f2e2;
+  --ink:#1b1916;
+  --ink-2:#4b463c;
+  --ink-3:#827b6c;
+  --red:#a5342a;
+  --teal:#2e5b55;
+  --gold:#a9853f;
+  --line:#d9cfb6;
+  --shadow:0 1px 0 rgba(0,0,0,.04), 0 10px 30px -18px rgba(40,30,10,.35);
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;overflow:hidden;
+  color:var(--ink);
+  background:var(--paper);
+  font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+  font-size:17px;line-height:1.95;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ===== 布局 ===== */
+.app{display:flex;height:100vh;height:100dvh;overflow:hidden}
+
+/* 左侧章节列表 */
+.sidebar{
+  width:306px;flex:none;height:100%;
+  display:flex;flex-direction:column;
+  background:linear-gradient(180deg,#f9f4e5,#f4eddb);
+  border-right:1px solid var(--line);
+  z-index:30;
+}
+.side-head{padding:22px 22px 14px;border-bottom:1px solid var(--line);flex:none}
+.side-head .ver{
+  font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.3em;
+  color:var(--gold);margin:0 0 4px;
+}
+.side-head h1{margin:0;font-size:26px;letter-spacing:.14em;font-weight:900;line-height:1.3}
+.side-head h1 em{font-style:normal;color:var(--red)}
+.side-head .slogan{
+  margin:8px 0 0;font-size:12px;letter-spacing:.08em;color:var(--ink-3);
+  font-family:"Noto Sans SC",sans-serif;
+}
+.tree{flex:1;overflow-y:auto;padding:12px 10px 40px;scrollbar-width:thin}
+.tree::-webkit-scrollbar{width:6px}
+.tree::-webkit-scrollbar-thumb{background:#d8cba9;border-radius:3px}
+.tree-group{
+  display:flex;align-items:center;gap:8px;
+  font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.22em;
+  color:var(--gold);padding:16px 12px 6px;
+}
+.tree-group::after{content:"";flex:1;height:1px;background:var(--line)}
+.tree-item{
+  display:flex;gap:10px;align-items:baseline;width:100%;
+  padding:8px 12px;margin:1px 0;border:0;border-radius:4px;
+  background:transparent;color:var(--ink-2);cursor:pointer;
+  font-family:"Noto Serif SC",serif;font-size:13.5px;line-height:1.6;text-align:left;
+  transition:background .15s,color .15s;
+}
+.tree-item .no{
+  font-family:"Noto Sans SC",sans-serif;font-size:10.5px;letter-spacing:.06em;
+  color:var(--ink-3);min-width:20px;
+}
+.tree-item:hover{background:#eee5cd;color:var(--ink)}
+.tree-item.active{background:#211f1a;color:#f3eddd}
+.tree-item.active .no{color:#c9a55c}
+.tree-item.plain{padding-left:12px}
+.tree-item .badge{
+  margin-left:auto;font-family:"Noto Sans SC",sans-serif;font-size:9px;
+  letter-spacing:.12em;color:var(--teal);border:1px solid currentColor;
+  border-radius:999px;padding:0 6px;flex:none;
+}
+.tree-item.active .badge{color:#7fb8ad}
+
+/* 右侧内容 */
+.content{
+  flex:1;height:100%;overflow-y:auto;overflow-x:hidden;
+  background:
+    radial-gradient(1200px 600px at 20% -10%, #fbf7ea 0%, transparent 60%),
+    radial-gradient(900px 500px at 90% 0%, #efe6cf 0%, transparent 55%),
+    var(--paper);
+  scroll-behavior:smooth;
+}
+.content::-webkit-scrollbar{width:8px}
+.content::-webkit-scrollbar-thumb{background:#d8cba9;border-radius:4px}
+.inner{max-width:900px;margin:0 auto;padding:46px 46px 90px}
+
+.view{display:none}
+.view.active{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+/* 封面页 */
+.cover{padding:26px 0 10px}
+.cover-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.kicker{font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.42em;color:var(--gold);margin:0 0 16px}
+.cover h1{font-size:clamp(58px,8vw,104px);line-height:1;letter-spacing:.08em;margin:0;font-weight:900}
+.cover h1 span{color:var(--red)}
+.cover .lead{font-size:20px;letter-spacing:.14em;margin:24px 0 6px;color:var(--ink-2)}
+.cover .sub{margin:0 0 26px;color:var(--ink-3);font-size:14px;letter-spacing:.08em}
+.meta{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.meta li{
+  font-family:"Noto Sans SC",sans-serif;font-size:11.5px;letter-spacing:.06em;
+  padding:5px 12px;border:1px solid var(--line);border-radius:2px;background:#fbf6e6;color:var(--ink-2);
+}
+.meta b{color:var(--red);font-weight:600}
+.cover-fig{margin:0;position:relative}
+.cover-fig img{width:100%;display:block;border-radius:2px;box-shadow:var(--shadow)}
+.cover-fig::after{content:"";position:absolute;inset:12px;border:1px solid rgba(165,52,42,.28);pointer-events:none}
+figcaption{font-family:"Noto Sans SC",sans-serif;font-size:11px;color:var(--ink-3);letter-spacing:.12em;margin-top:9px}
+
+/* 通用排版 */
+.eyebrow{font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.36em;color:var(--gold);margin:0 0 8px}
+h2.title{font-size:30px;letter-spacing:.1em;margin:0 0 6px;font-weight:700}
+.rule{height:1px;background:linear-gradient(to right,var(--ink) 0 40px,var(--line) 40px);margin:16px 0 24px}
+p{margin:0 0 15px}
+.muted{color:var(--ink-3)}
+
+/* 凡例 */
+.notes-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.note-card{border:1px solid var(--line);background:#fbf6e6;padding:20px 22px;border-radius:2px}
+.note-card h4{margin:0 0 6px;font-size:15px;letter-spacing:.08em}
+.note-card p{margin:0;font-size:14px;line-height:1.85;color:var(--ink-2)}
+.pen{font-weight:600}
+.pen.a{color:var(--red)}
+.pen.b{color:var(--teal)}
+
+/* 归纳表 */
+table{width:100%;border-collapse:collapse;font-size:14px;margin:6px 0 22px}
+th,td{text-align:left;padding:11px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Noto Sans SC",sans-serif;font-size:11.5px;letter-spacing:.16em;color:var(--ink-3);font-weight:500}
+td:first-child{font-weight:600;letter-spacing:.06em}
+td .arrow{color:var(--gold)}
+
+/* 卷首条 */
+.vol-band{margin:0 0 26px}
+.vol-tag{
+  display:inline-block;font-family:"Noto Sans SC",sans-serif;font-size:11px;
+  letter-spacing:.26em;color:var(--red);border:1px solid rgba(165,52,42,.35);
+  padding:4px 12px;border-radius:999px;background:#fffaf0;
+}
+.vol-lead{
+  font-size:16px;color:var(--ink-2);margin:16px 0 18px;
+  padding-left:16px;border-left:2px solid var(--red);line-height:2;
+}
+.vol-fig{margin:0 0 28px}
+.vol-fig img{width:100%;max-height:360px;object-fit:cover;display:block;border-radius:2px;box-shadow:var(--shadow)}
+
+/* 章卡 */
+.ch{border:1px solid var(--line);background:#fbf7e9;border-radius:2px;padding:26px 28px 22px;position:relative}
+.ch::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--paper-2)}
+.ch-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:14px}
+.ch-num{
+  font-family:"Noto Sans SC",sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.06em;
+  color:var(--red);border:1px solid rgba(165,52,42,.35);border-radius:50%;
+  width:40px;height:40px;display:flex;align-items:center;justify-content:center;flex:none;background:#fffaf0;
+}
+.ch-head h3{margin:1px 0 4px;font-size:21px;letter-spacing:.05em;font-weight:700;line-height:1.5}
+.ch-pos{margin:0;font-size:13.5px;color:var(--ink-3)}
+.secs{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:7px}
+.secs li{font-size:14.5px;color:var(--ink-2);display:flex;gap:12px;align-items:baseline}
+.secs b{font-family:"Noto Sans SC",sans-serif;font-size:11px;color:var(--gold);font-weight:600;letter-spacing:.06em;min-width:24px}
+.points{border-top:1px dashed var(--line);margin:14px 0 0;padding:14px 0 0;list-style:none;display:grid;gap:6px}
+.points li{font-size:14px;position:relative;padding-left:16px;line-height:1.8}
+.points li::before{content:"●";position:absolute;left:0;top:0;font-size:8px;color:var(--red);line-height:2.6}
+
+/* 疑案卡片 */
+.case{border:1px solid var(--line);background:#fbf6e6;padding:18px 20px;border-radius:2px;margin:0 0 14px}
+.case .ev{font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.16em;color:var(--gold);margin-bottom:8px}
+.case .quote{font-size:15px;line-height:1.9;color:var(--ink);border-left:2px solid var(--red);padding-left:14px;margin:0 0 8px}
+.case .judge{margin:0;font-size:13.5px;color:var(--ink-2);line-height:1.85}
+
+/* 工艺术卡片 */
+.tech-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:6px}
+.tech{border:1px solid var(--line);background:#fbf6e6;padding:18px 20px 14px;border-radius:2px}
+.tech h4{margin:0 0 2px;font-size:17px;letter-spacing:.08em}
+.tech .era{font-family:"Noto Sans SC",sans-serif;font-size:10.5px;letter-spacing:.14em;color:var(--gold);margin-bottom:10px}
+.tech p{margin:0 0 7px;font-size:13.5px;line-height:1.85;color:var(--ink-2)}
+.tech p b{color:var(--ink);font-weight:600}
+.tech .risk{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:var(--red);font-size:13px}
+
+/* 诗词库 */
+.sub-h{margin:34px 0 14px;font-size:18px;letter-spacing:.14em;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.sub-h span{font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.14em;color:var(--ink-3);font-weight:400}
+.poem-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:0 0 8px}
+.poem{border:1px solid var(--line);background:#fbf6e6;padding:18px 20px 16px;border-radius:2px}
+.poem-use{font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.18em;color:var(--gold);margin-bottom:10px}
+.poem-text{font-size:19px;line-height:1.75;letter-spacing:.06em;color:var(--ink);font-weight:600}
+.poem-src{font-family:"Noto Sans SC",sans-serif;font-size:12px;color:var(--ink-3);margin:8px 0 10px;letter-spacing:.08em}
+.poem-note{margin:0;font-size:13.5px;line-height:1.85;color:var(--ink-2);padding-top:10px;border-top:1px dashed var(--line)}
+
+/* 手机存档提示 */
+.callout{margin:16px 0;border:1px solid var(--line);border-left:3px solid var(--teal);background:#f6f1e0;padding:20px 24px;border-radius:2px}
+.callout h4{margin:0 0 8px;font-size:16px;letter-spacing:.1em}
+.callout ul{margin:0;padding-left:20px;font-size:14px;color:var(--ink-2);line-height:1.95}
+.callout li{margin-bottom:4px}
+.callout .last{margin:12px 0 0;padding-top:10px;border-top:1px dashed var(--line);font-size:14px;color:var(--ink)}
+
+/* 正条文 */
+.art{margin:14px 0 0;padding:20px 24px;border:1px solid var(--line);background:#fbf7e9;border-radius:2px}
+.art .no{font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.2em;color:var(--red);margin-bottom:6px}
+.art p{margin:0 0 10px;font-size:15px;line-height:1.95;color:var(--ink-2)}
+.art p:last-child{margin-bottom:0}
+.art .bat-line{margin:8px 0 0;font-family:"KaiTi","STKaiti","Kaiti SC",serif;font-size:13.5px;line-height:1.85}
+.art .bat-line.a{color:var(--red)}
+.art .bat-line.b{color:var(--teal)}
+
+/* 文中插图 */
+.fig-in{margin:22px 0;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.fig-in img{width:100%;max-height:300px;object-fit:cover;display:block;border-radius:2px;box-shadow:var(--shadow)}
+.fig-in.tall img{width:auto;max-width:52%;max-height:400px;object-fit:contain;margin:0 auto;box-shadow:none;background:#fbf6e6;padding:6px}
+.fig-in figcaption{font-family:"Noto Sans SC",sans-serif;font-size:11px;color:var(--ink-3);letter-spacing:.12em;margin-top:8px;text-align:right}
+.fig-in.tall figcaption{text-align:center}
+@media (max-width:900px){.fig-in.tall img{max-width:78%}}
+
+/* 条文 */
+.clause{margin:20px 0;padding:22px 26px;background:#211f1a;color:#e8e0cc;border-radius:2px;box-shadow:var(--shadow);font-size:15px;line-height:1.95}
+.clause-no{font-family:"Noto Sans SC",sans-serif;font-size:11px;letter-spacing:.28em;color:#c9a55c;margin-bottom:8px}
+.clause p{margin:0 0 6px}
+.clause .bat{font-family:"KaiTi","STKaiti","Kaiti SC",serif;font-size:13.5px;line-height:1.9;margin-top:12px}
+.clause .bat.a{color:#e28475}
+.clause .bat.b{color:#7fb8ad}
+
+/* 附录 */
+.appendix{margin-top:22px;border:1px dashed var(--line);padding:24px 26px;background:#fbf6e6;border-radius:2px}
+.appendix h3{margin:0 0 10px;font-size:17px;letter-spacing:.1em}
+.appendix ol{margin:0;padding-left:22px;font-size:14px;color:var(--ink-2);line-height:1.95}
+.appendix li{margin-bottom:5px}
+.ext-row{margin:24px 0 8px}
+.ext-btn{display:inline-block;font-family:"Noto Sans SC",sans-serif;font-size:14px;letter-spacing:.06em;color:#fff;background:var(--red);padding:10px 20px;border-radius:2px;text-decoration:none;line-height:1.6}
+.ext-btn:hover{opacity:.88}
+.ext-pending{display:inline-block;font-family:"Noto Sans SC",sans-serif;font-size:13px;color:var(--ink-3);border:1px dashed var(--line);padding:9px 16px;border-radius:2px;background:#fbf6e6}
+.ext-tip{font-family:"Noto Sans SC",sans-serif;font-size:13px;color:var(--ink-3);margin:10px 0 0}
+.ext-tip a{color:var(--red)}
+.ext-frame{display:block;width:100%;height:82vh;border:1px solid var(--line);border-radius:2px;background:#f6f0e4}
+
+/* 翻页 */
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:38px;padding-top:22px;border-top:1px solid var(--line)}
+.pager button{
+  border:1px solid var(--line);background:#fbf6e6;border-radius:2px;padding:14px 18px;
+  text-align:left;cursor:pointer;font-family:"Noto Serif SC",serif;color:var(--ink);
+  transition:.18s;
+}
+.pager button:hover{border-color:#c8b98e;box-shadow:var(--shadow)}
+.pager button:disabled{opacity:.35;cursor:default;box-shadow:none;border-color:var(--line)}
+.pager .lbl{display:block;font-family:"Noto Sans SC",sans-serif;font-size:10.5px;letter-spacing:.2em;color:var(--ink-3);margin-bottom:4px}
+.pager .ttl{font-size:14.5px;letter-spacing:.04em}
+.pager .next{text-align:right}
+
+/* 移动端 */
+.menu-btn{
+  display:none;position:fixed;left:14px;top:14px;z-index:60;
+  width:42px;height:42px;border-radius:50%;border:1px solid var(--line);
+  background:rgba(251,246,230,.94);color:var(--ink);font-size:18px;cursor:pointer;
+  align-items:center;justify-content:center;box-shadow:var(--shadow);
+}
+.mask{display:none;position:fixed;inset:0;background:rgba(20,16,8,.4);z-index:25}
+@media (max-width:900px){
+  .menu-btn{display:flex}
+  .sidebar{position:fixed;left:0;top:0;transform:translateX(-100%);transition:.25s;box-shadow:var(--shadow)}
+  .sidebar.open{transform:none}
+  .mask.show{display:block}
+  .inner{padding:68px 20px 70px}
+  .cover-grid{grid-template-columns:1fr;gap:26px}
+  .notes-grid{grid-template-columns:1fr}
+  .ch{padding:20px 18px}
+  .pager{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<button aria-label="章节目录" class="menu-btn" id="menuBtn">☰</button>
+<div class="mask" id="mask"></div>
+<div class="app">
+<!-- ===== 左侧章节列表 ===== -->
+<aside class="sidebar" id="sidebar">
+<div class="side-head">
+<p class="ver">第 0.4 版 · 全本 + 补遗卷</p>
+<h1>穿越<em>指南</em></h1>
+<p class="slogan">穿越不可逆，但指南会过期。</p>
+</div>
+<nav class="tree" id="tree">%%SIDEBAR%%</nav>
+</aside>
+<!-- ===== 右侧章节内容 ===== -->
+<main class="content" id="content">
+<div class="inner">%%CONTENT%%
+      <div class="pager" id="pager">
+        <button id="prevBtn"><span class="lbl">← 上一章</span><span class="ttl"></span></button>
+        <button id="nextBtn" class="next"><span class="lbl">下一章 →</span><span class="ttl"></span></button>
+      </div>
+</div>
+</main>
+</div>
+<script>window.__LEGACY_TARGETS__ = %%LEGACY_MAP%%;</script>
+<script>
+(function(){
+  var items = Array.prototype.slice.call(document.querySelectorAll('.tree-item'));
+  var views = Array.prototype.slice.call(document.querySelectorAll('.view'));
+  var content = document.getElementById('content');
+  var sidebar = document.getElementById('sidebar');
+  var mask = document.getElementById('mask');
+  var menuBtn = document.getElementById('menuBtn');
+  var prevBtn = document.getElementById('prevBtn');
+  var nextBtn = document.getElementById('nextBtn');
+  var pager = document.getElementById('pager');
+  var order = items.map(function(i){ return i.dataset.target; });
+  var cur = 0;
+
+  var shortTitle = {};
+  items.forEach(function(i){
+    shortTitle[i.dataset.target] = i.childNodes[1] ? i.childNodes[1].textContent.trim() : i.textContent.trim();
+  });
+
+  function show(id, pushHash){
+    var idx = order.indexOf(id);
+    if (idx < 0) { idx = 0; id = order[0]; }
+    cur = idx;
+    views.forEach(function(v){ v.classList.toggle('active', v.id === id); });
+    items.forEach(function(i){ i.classList.toggle('active', i.dataset.target === id); });
+    var active = items[idx];
+    if (active && sidebar.scrollHeight > sidebar.clientHeight) {
+      var r = active.getBoundingClientRect();
+      var sr = sidebar.getBoundingClientRect();
+      if (r.top < sr.top + 60 || r.bottom > sr.bottom - 20) active.scrollIntoView({block:'center'});
+    }
+    content.scrollTop = 0;
+
+    if (idx === 0) { pager.style.display = 'none'; }
+    else {
+      pager.style.display = '';
+      var p = items[idx - 1], n = items[idx + 1];
+      prevBtn.disabled = !p;
+      nextBtn.disabled = !n;
+      prevBtn.querySelector('.ttl').textContent = p ? shortTitle[p.dataset.target] : '';
+      nextBtn.querySelector('.ttl').textContent = n ? shortTitle[n.dataset.target] : '';
+    }
+
+    if (pushHash) history.replaceState(null, '', '#' + id);
+    sidebar.classList.remove('open');
+    mask.classList.remove('show');
+  }
+
+  items.forEach(function(i){
+    i.addEventListener('click', function(){ show(i.dataset.target, true); });
+  });
+  prevBtn.addEventListener('click', function(){ if (cur > 0) show(order[cur - 1], true); });
+  nextBtn.addEventListener('click', function(){ if (cur < order.length - 1) show(order[cur + 1], true); });
+
+  function toggleMenu(e){
+    e.stopPropagation();
+    sidebar.classList.toggle('open');
+    mask.classList.toggle('show');
+  }
+  menuBtn.addEventListener('click', toggleMenu);
+  mask.addEventListener('click', function(){
+    sidebar.classList.remove('open');
+    mask.classList.remove('show');
+  });
+
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'ArrowLeft' && cur > 0) show(order[cur - 1], true);
+    if (e.key === 'ArrowRight' && cur < order.length - 1) show(order[cur + 1], true);
+  });
+
+  var init = (location.hash || '').replace('#', '');
+  if (window.__LEGACY_TARGETS__ && window.__LEGACY_TARGETS__[init]) init = window.__LEGACY_TARGETS__[init];
+  show(order.indexOf(init) >= 0 ? init : 'p-cover', false);
+})();
+</script>
+<script>
+(function(){
+  window.addEventListener('message', function(e){
+    var d = e.data || {};
+    if (d.type !== 'skill-height') return;
+    var frames = document.querySelectorAll('iframe.ext-frame');
+    for (var i = 0; i < frames.length; i++) {
+      if (frames[i].contentWindow === e.source) {
+        var h = Math.max(480, d.h + 24);
+        frames[i].style.height = h + 'px';
+      }
+    }
+  });
+})();
+</script>
+</body>
+</html>

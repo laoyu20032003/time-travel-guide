@@ -1,0 +1,988 @@
+{
+ "version": 1,
+ "title": "穿越指南 · 第 0.4 版 · 全本",
+ "edition": "第 0.4 版 · 全本",
+ "frontmatter": [
+  {
+   "id": "p-cover",
+   "file": "pages/p-cover.html",
+   "nav_no": "·",
+   "nav_title": "封面"
+  },
+  {
+   "id": "p-notes",
+   "file": "pages/p-notes.html",
+   "nav_no": "·",
+   "nav_title": "凡例"
+  },
+  {
+   "id": "p-survey",
+   "file": "pages/p-survey.html",
+   "nav_no": "·",
+   "nav_title": "归纳：短剧穿越只有四层"
+  },
+  {
+   "id": "p-db2",
+   "file": "pages/p-db2.html",
+   "nav_no": "·",
+   "nav_title": "读数据：11.8 万条穿越剧告诉我们什么"
+  },
+  {
+   "id": "p-index",
+   "file": "pages/p-index.html",
+   "nav_no": "·",
+   "nav_title": "章节索引"
+  }
+ ],
+ "volumes": [
+  {
+   "id": "8ae79081-d76e-5565-bcd7-5783ddb0534d",
+   "name": "勘察",
+   "intro_file": "volumes/8ae79081-d76e-5565-bcd7-5783ddb0534d.html",
+   "chapters": [
+    {
+     "id": "9ebb3ae6-08e9-55f1-8cd4-325915fa1ec4",
+     "legacy_id": "p-ch01",
+     "file": "chapters/9ebb3ae6-08e9-55f1-8cd4-325915fa1ec4.html"
+    },
+    {
+     "id": "5d904b03-0b52-5ccf-b29a-9c63012f4766",
+     "legacy_id": "p-ch02",
+     "file": "chapters/5d904b03-0b52-5ccf-b29a-9c63012f4766.html"
+    },
+    {
+     "id": "0895fd46-719b-5690-9d6f-7d3d0b00fd15",
+     "legacy_id": "p-ch03",
+     "file": "chapters/0895fd46-719b-5690-9d6f-7d3d0b00fd15.html"
+    }
+   ]
+  },
+  {
+   "id": "0674a1e0-3aef-5928-8653-79fc54462e31",
+   "name": "基础科目",
+   "intro_file": "volumes/0674a1e0-3aef-5928-8653-79fc54462e31.html",
+   "chapters": [
+    {
+     "id": "95716c97-e294-5cde-b013-043879fe7709",
+     "legacy_id": "p-ch04",
+     "file": "chapters/95716c97-e294-5cde-b013-043879fe7709.html"
+    },
+    {
+     "id": "2d6ca515-f4ee-5497-bf31-263738058a04",
+     "legacy_id": "p-ch05",
+     "file": "chapters/2d6ca515-f4ee-5497-bf31-263738058a04.html"
+    },
+    {
+     "id": "8aed6ac3-a13f-593d-838b-5ccb3ad6bdbf",
+     "legacy_id": "p-ch06",
+     "file": "chapters/8aed6ac3-a13f-593d-838b-5ccb3ad6bdbf.html"
+    },
+    {
+     "id": "bc471a10-ff46-53f9-a863-c9bead51209c",
+     "legacy_id": "p-ch07",
+     "file": "chapters/bc471a10-ff46-53f9-a863-c9bead51209c.html"
+    },
+    {
+     "id": "91dabe34-c27e-569a-98ad-5df7eb83891e",
+     "legacy_id": "p-ch20",
+     "file": "chapters/91dabe34-c27e-569a-98ad-5df7eb83891e.html"
+    }
+   ]
+  },
+  {
+   "id": "e525fdbb-ddfc-5cbc-b27b-ff0ba6422663",
+   "name": "金手指",
+   "intro_file": "volumes/e525fdbb-ddfc-5cbc-b27b-ff0ba6422663.html",
+   "chapters": [
+    {
+     "id": "0aefe106-5158-5b8d-8a90-b58dc14e79a0",
+     "legacy_id": "p-ch08",
+     "file": "chapters/0aefe106-5158-5b8d-8a90-b58dc14e79a0.html"
+    },
+    {
+     "id": "18db35f3-6920-539c-8e5f-4ff054d56969",
+     "legacy_id": "p-ch09",
+     "file": "chapters/18db35f3-6920-539c-8e5f-4ff054d56969.html"
+    },
+    {
+     "id": "7836c7b2-6cde-5ab8-9ff1-eecd6dc83b47",
+     "legacy_id": "p-ch10",
+     "file": "chapters/7836c7b2-6cde-5ab8-9ff1-eecd6dc83b47.html"
+    }
+   ]
+  },
+  {
+   "id": "728087c0-c6e1-5baf-9228-d009a4382fc6",
+   "name": "场景",
+   "intro_file": "volumes/728087c0-c6e1-5baf-9228-d009a4382fc6.html",
+   "chapters": [
+    {
+     "id": "68cff694-18b1-5cb6-b2c5-ef2b757d25df",
+     "legacy_id": "p-ch11",
+     "file": "chapters/68cff694-18b1-5cb6-b2c5-ef2b757d25df.html"
+    },
+    {
+     "id": "5eec9ff8-d318-5bea-8d39-b183dd564755",
+     "legacy_id": "p-ch12",
+     "file": "chapters/5eec9ff8-d318-5bea-8d39-b183dd564755.html"
+    },
+    {
+     "id": "d0a48083-0511-5b05-af60-367071cf7e5f",
+     "legacy_id": "p-ch12b",
+     "file": "chapters/d0a48083-0511-5b05-af60-367071cf7e5f.html"
+    },
+    {
+     "id": "70f8ee09-8fa1-58d2-8fe6-600df03c311d",
+     "legacy_id": "p-ch13",
+     "file": "chapters/70f8ee09-8fa1-58d2-8fe6-600df03c311d.html"
+    },
+    {
+     "id": "0b6ef0f3-77f8-5c1d-a4fd-95a945c9f96e",
+     "legacy_id": "p-ch13b",
+     "file": "chapters/0b6ef0f3-77f8-5c1d-a4fd-95a945c9f96e.html"
+    },
+    {
+     "id": "fda630f6-8a54-57b9-aa86-5001124f29f1",
+     "legacy_id": "p-ch13c",
+     "file": "chapters/fda630f6-8a54-57b9-aa86-5001124f29f1.html"
+    }
+   ]
+  },
+  {
+   "id": "61c3fe01-cd3b-5319-8d74-9217ef64f943",
+   "name": "两界往来",
+   "intro_file": "volumes/61c3fe01-cd3b-5319-8d74-9217ef64f943.html",
+   "chapters": [
+    {
+     "id": "787fddca-7461-51f7-9452-1b3897ae49f0",
+     "legacy_id": "p-ch14",
+     "file": "chapters/787fddca-7461-51f7-9452-1b3897ae49f0.html"
+    },
+    {
+     "id": "1918fad8-3f8d-57a3-86d3-4365d89583a4",
+     "legacy_id": "p-ch15",
+     "file": "chapters/1918fad8-3f8d-57a3-86d3-4365d89583a4.html"
+    },
+    {
+     "id": "357dcbc9-6e8c-5615-ba13-f146b641a024",
+     "legacy_id": "p-ch16",
+     "file": "chapters/357dcbc9-6e8c-5615-ba13-f146b641a024.html"
+    },
+    {
+     "id": "003b4af5-85db-54bb-aaa2-806d577edd2e",
+     "legacy_id": "p-ch16b",
+     "file": "chapters/003b4af5-85db-54bb-aaa2-806d577edd2e.html"
+    },
+    {
+     "id": "55834c81-375d-5d2c-bc8e-3eb42c7d7b4f",
+     "legacy_id": "p-ch16c",
+     "file": "chapters/55834c81-375d-5d2c-bc8e-3eb42c7d7b4f.html"
+    }
+   ]
+  },
+  {
+   "id": "2480a306-36e6-5412-bd95-04ba9450be23",
+   "name": "同侪",
+   "intro_file": "volumes/2480a306-36e6-5412-bd95-04ba9450be23.html",
+   "chapters": [
+    {
+     "id": "779d87b2-2564-5377-9f17-4ce8f7633ebf",
+     "legacy_id": "p-ch17",
+     "file": "chapters/779d87b2-2564-5377-9f17-4ce8f7633ebf.html"
+    },
+    {
+     "id": "0a6582b8-8483-5fb7-8095-7c3c041020a4",
+     "legacy_id": "p-ch18",
+     "file": "chapters/0a6582b8-8483-5fb7-8095-7c3c041020a4.html"
+    },
+    {
+     "id": "9cea6d5b-cf78-5e69-a7d9-c66ebf5bd758",
+     "legacy_id": "p-ch19",
+     "file": "chapters/9cea6d5b-cf78-5e69-a7d9-c66ebf5bd758.html"
+    }
+   ]
+  },
+  {
+   "id": "f50a8a06-0383-55d4-b346-b8122d46aa8f",
+   "name": "穿书、穿剧与游戏",
+   "intro_file": "volumes/f50a8a06-0383-55d4-b346-b8122d46aa8f.html",
+   "chapters": [
+    {
+     "id": "482bf90a-7331-5ab0-b8e4-1ff695835beb",
+     "legacy_id": "p-ch24",
+     "file": "chapters/482bf90a-7331-5ab0-b8e4-1ff695835beb.html"
+    },
+    {
+     "id": "7ddd560c-c9f9-4972-9288-199a346e23df",
+     "file": "chapters/7ddd560c-c9f9-4972-9288-199a346e23df.html"
+    },
+    {
+     "id": "0e79fc2b-c325-4716-a884-899cdc06b887",
+     "file": "chapters/0e79fc2b-c325-4716-a884-899cdc06b887.html"
+    },
+    {
+     "id": "7b40d132-1bac-426f-92f8-99b8ffba1f7f",
+     "file": "chapters/7b40d132-1bac-426f-92f8-99b8ffba1f7f.html"
+    }
+   ]
+  },
+  {
+   "id": "c322563a-e965-4c6b-991a-6170a98c0403",
+   "name": "生存、年代与种田",
+   "intro_file": "volumes/c322563a-e965-4c6b-991a-6170a98c0403.html",
+   "chapters": [
+    {
+     "id": "7dbac82c-4bf9-5c94-b05a-1d2d3e984b8e",
+     "legacy_id": "p-ch25",
+     "file": "chapters/7dbac82c-4bf9-5c94-b05a-1d2d3e984b8e.html"
+    },
+    {
+     "id": "a3a4c44a-6ac5-5fe3-a6ca-7cb91e7f8962",
+     "legacy_id": "p-ch26",
+     "file": "chapters/a3a4c44a-6ac5-5fe3-a6ca-7cb91e7f8962.html"
+    },
+    {
+     "id": "04a635b8-9f93-4824-abb4-94fb87934962",
+     "file": "chapters/04a635b8-9f93-4824-abb4-94fb87934962.html"
+    },
+    {
+     "id": "20a9e235-4906-4692-a09e-c2f4e10bce93",
+     "file": "chapters/20a9e235-4906-4692-a09e-c2f4e10bce93.html"
+    },
+    {
+     "id": "2d3ea0f1-4779-54ad-8b93-80197baebac5",
+     "legacy_id": "p-ch28",
+     "file": "chapters/2d3ea0f1-4779-54ad-8b93-80197baebac5.html"
+    },
+    {
+     "id": "f405bef2-abda-5b75-a0f7-c0abee6d9382",
+     "legacy_id": "p-ch30",
+     "file": "chapters/f405bef2-abda-5b75-a0f7-c0abee6d9382.html"
+    }
+   ]
+  },
+  {
+   "id": "3b67a4ab-9f1c-4323-be0b-dd6ad55745ee",
+   "name": "历史穿越",
+   "intro_file": "volumes/3b67a4ab-9f1c-4323-be0b-dd6ad55745ee.html",
+   "chapters": [
+    {
+     "id": "d272b24f-eed1-4064-a0cb-275a1b068d89",
+     "file": "chapters/d272b24f-eed1-4064-a0cb-275a1b068d89.html"
+    },
+    {
+     "id": "cf45929b-aa49-43b6-9b2d-432bc8b829d4",
+     "file": "chapters/cf45929b-aa49-43b6-9b2d-432bc8b829d4.html"
+    },
+    {
+     "id": "048c56e4-b9d6-477a-a111-59ace802456b",
+     "file": "chapters/048c56e4-b9d6-477a-a111-59ace802456b.html"
+    },
+    {
+     "id": "bbb2f80f-26e8-578a-97cd-8f8fa830830d",
+     "file": "chapters/bbb2f80f-26e8-578a-97cd-8f8fa830830d.html"
+    }
+   ]
+  },
+  {
+   "id": "6389f594-bf7a-49cf-884f-65436a4e16fb",
+   "name": "翻身路线",
+   "intro_file": "volumes/6389f594-bf7a-49cf-884f-65436a4e16fb.html",
+   "chapters": [
+    {
+     "id": "92a62674-252d-56a9-8a54-4ea1658cc174",
+     "legacy_id": "p-ch27",
+     "file": "chapters/92a62674-252d-56a9-8a54-4ea1658cc174.html"
+    },
+    {
+     "id": "b26cfd49-6a0b-59c1-9b33-bfef2b8db4b2",
+     "legacy_id": "p-ch30a",
+     "file": "chapters/b26cfd49-6a0b-59c1-9b33-bfef2b8db4b2.html"
+    },
+    {
+     "id": "5df95292-e720-4d24-aec9-8f5297bb28d5",
+     "file": "chapters/5df95292-e720-4d24-aec9-8f5297bb28d5.html"
+    },
+    {
+     "id": "32a5f401-b98e-4a9a-9536-872fdb2aa7df",
+     "file": "chapters/32a5f401-b98e-4a9a-9536-872fdb2aa7df.html"
+    }
+   ]
+  },
+  {
+   "id": "f4c58c29-e915-46e4-9fd6-c703c4cfeeb2",
+   "name": "宫廷/权谋/宅斗",
+   "intro_file": "volumes/f4c58c29-e915-46e4-9fd6-c703c4cfeeb2.html",
+   "chapters": [
+    {
+     "id": "c183d28d-9ee9-4e79-a90a-52b2d840976f",
+     "file": "chapters/c183d28d-9ee9-4e79-a90a-52b2d840976f.html"
+    },
+    {
+     "id": "1b09b11b-9eac-4499-ba03-334dd3c4bb06",
+     "file": "chapters/1b09b11b-9eac-4499-ba03-334dd3c4bb06.html"
+    },
+    {
+     "id": "20ccc57e-0982-48bf-8c01-b1d04bc9f1b5",
+     "file": "chapters/20ccc57e-0982-48bf-8c01-b1d04bc9f1b5.html"
+    }
+   ]
+  },
+  {
+   "id": "05bb7ee3-ed77-4c95-9c4c-702fcf3854ae",
+   "name": "萌娃与兽世",
+   "intro_file": "volumes/05bb7ee3-ed77-4c95-9c4c-702fcf3854ae.html",
+   "chapters": [
+    {
+     "id": "9fc5040c-e190-41e4-8df7-1eedf6abdcfd",
+     "file": "chapters/9fc5040c-e190-41e4-8df7-1eedf6abdcfd.html"
+    },
+    {
+     "id": "bfde9536-c315-45d4-accc-4ff8961ffa0a",
+     "file": "chapters/bfde9536-c315-45d4-accc-4ff8961ffa0a.html"
+    },
+    {
+     "id": "51cfabb9-d66c-5520-a762-f7cf90eb257b",
+     "file": "chapters/51cfabb9-d66c-5520-a762-f7cf90eb257b.html"
+    },
+    {
+     "id": "d7f8a11a-12e3-5b69-99dc-6f9ba2eb1a84",
+     "legacy_id": "p-ch29",
+     "file": "chapters/d7f8a11a-12e3-5b69-99dc-6f9ba2eb1a84.html"
+    }
+   ]
+  },
+  {
+   "id": "6244a4f3-610b-5af3-acf0-e39c11fc6f11",
+   "name": "问天",
+   "intro_file": "volumes/6244a4f3-610b-5af3-acf0-e39c11fc6f11.html",
+   "chapters": [
+    {
+     "id": "4396c791-b181-5547-a095-45c854063a92",
+     "legacy_id": "p-ch31",
+     "file": "chapters/4396c791-b181-5547-a095-45c854063a92.html"
+    },
+    {
+     "id": "c379ae4d-1cd8-531f-a682-d48d8f2466f4",
+     "legacy_id": "p-ch32",
+     "file": "chapters/c379ae4d-1cd8-531f-a682-d48d8f2466f4.html"
+    },
+    {
+     "id": "9a1cd4c5-98c9-5ada-bb73-86a464542044",
+     "legacy_id": "p-ch33",
+     "file": "chapters/9a1cd4c5-98c9-5ada-bb73-86a464542044.html"
+    },
+    {
+     "id": "1e50bc45-2bdb-5734-a9a5-54e561fb8f12",
+     "legacy_id": "p-ch34",
+     "file": "chapters/1e50bc45-2bdb-5734-a9a5-54e561fb8f12.html"
+    },
+    {
+     "id": "8daca9a8-2bf6-5f8d-aa51-89b05d207eae",
+     "legacy_id": "p-ch35",
+     "file": "chapters/8daca9a8-2bf6-5f8d-aa51-89b05d207eae.html"
+    },
+    {
+     "id": "87654f9c-09a9-5b7f-b5d7-10e06c5117cb",
+     "legacy_id": "p-ch36",
+     "file": "chapters/87654f9c-09a9-5b7f-b5d7-10e06c5117cb.html"
+    },
+    {
+     "id": "53a9e4df-464c-541b-a94b-9df7c8fa78f8",
+     "legacy_id": "p-ch37",
+     "file": "chapters/53a9e4df-464c-541b-a94b-9df7c8fa78f8.html"
+    }
+   ]
+  },
+  {
+   "id": "9bb1057e-401c-56e2-a52e-17bffef0527b",
+   "name": "灶台",
+   "intro_file": "volumes/9bb1057e-401c-56e2-a52e-17bffef0527b.html",
+   "chapters": [
+    {
+     "id": "a011222f-6acf-5f2d-9c1c-fbe291dbed18",
+     "legacy_id": "p-ch38",
+     "file": "chapters/a011222f-6acf-5f2d-9c1c-fbe291dbed18.html"
+    },
+    {
+     "id": "8a1bd3ce-e9a4-51d5-9db7-e3461c90916a",
+     "legacy_id": "p-ch39",
+     "file": "chapters/8a1bd3ce-e9a4-51d5-9db7-e3461c90916a.html"
+    },
+    {
+     "id": "5192858f-4b4e-5f7f-9d2a-9839b5b4e4bb",
+     "legacy_id": "p-ch40",
+     "file": "chapters/5192858f-4b4e-5f7f-9d2a-9839b5b4e4bb.html"
+    },
+    {
+     "id": "d915effd-f7e6-50fa-ad95-069c4c36c6b6",
+     "legacy_id": "p-ch41",
+     "file": "chapters/d915effd-f7e6-50fa-ad95-069c4c36c6b6.html"
+    },
+    {
+     "id": "a7d13fa9-cd9c-5921-946b-802cc4ae38bc",
+     "legacy_id": "p-ch42",
+     "file": "chapters/a7d13fa9-cd9c-5921-946b-802cc4ae38bc.html"
+    },
+    {
+     "id": "095fe80e-c3dd-5350-b212-b4cfa20fe485",
+     "legacy_id": "p-ch43",
+     "file": "chapters/095fe80e-c3dd-5350-b212-b4cfa20fe485.html"
+    },
+    {
+     "id": "547e24e4-8032-5625-91a9-2455c8dcaf1e",
+     "legacy_id": "p-ch44",
+     "file": "chapters/547e24e4-8032-5625-91a9-2455c8dcaf1e.html"
+    }
+   ]
+  },
+  {
+   "id": "81d9e3d8-466b-537c-ac74-24304e8cb01a",
+   "name": "衣裳",
+   "intro_file": "volumes/81d9e3d8-466b-537c-ac74-24304e8cb01a.html",
+   "chapters": [
+    {
+     "id": "b0918aa3-75db-5f33-8779-8111d6d2d549",
+     "legacy_id": "p-ch45",
+     "file": "chapters/b0918aa3-75db-5f33-8779-8111d6d2d549.html"
+    },
+    {
+     "id": "3a212552-1988-5fc0-b433-4454afa4563d",
+     "legacy_id": "p-ch46",
+     "file": "chapters/3a212552-1988-5fc0-b433-4454afa4563d.html"
+    },
+    {
+     "id": "16c2d221-85cd-5baa-a6f6-650ca20668b5",
+     "legacy_id": "p-ch47",
+     "file": "chapters/16c2d221-85cd-5baa-a6f6-650ca20668b5.html"
+    },
+    {
+     "id": "c073e1e2-198b-5bb7-adae-21e4cbe5eeb5",
+     "legacy_id": "p-ch48",
+     "file": "chapters/c073e1e2-198b-5bb7-adae-21e4cbe5eeb5.html"
+    },
+    {
+     "id": "107f186a-d70d-5a78-8f6a-eb1f0fa4d17f",
+     "legacy_id": "p-ch49",
+     "file": "chapters/107f186a-d70d-5a78-8f6a-eb1f0fa4d17f.html"
+    },
+    {
+     "id": "559f5486-eeb6-5d3c-b285-f0ac99287334",
+     "legacy_id": "p-ch50",
+     "file": "chapters/559f5486-eeb6-5d3c-b285-f0ac99287334.html"
+    },
+    {
+     "id": "4d2c5fd0-2e02-5c93-bece-a70fa284fe7c",
+     "legacy_id": "p-ch51",
+     "file": "chapters/4d2c5fd0-2e02-5c93-bece-a70fa284fe7c.html"
+    }
+   ]
+  },
+  {
+   "id": "7fe2972f-d84f-52d3-be8c-da992911ffe7",
+   "name": "住",
+   "intro_file": "volumes/7fe2972f-d84f-52d3-be8c-da992911ffe7.html",
+   "chapters": [
+    {
+     "id": "6b1e945b-d0a9-54ad-924c-28728e539246",
+     "legacy_id": "p-ch52",
+     "file": "chapters/6b1e945b-d0a9-54ad-924c-28728e539246.html"
+    },
+    {
+     "id": "82bae836-7034-5c4c-8c4b-26c9e731b01e",
+     "legacy_id": "p-ch53",
+     "file": "chapters/82bae836-7034-5c4c-8c4b-26c9e731b01e.html"
+    },
+    {
+     "id": "9a116bc6-568b-5e7b-a9f3-9a4e08539f7f",
+     "legacy_id": "p-ch54",
+     "file": "chapters/9a116bc6-568b-5e7b-a9f3-9a4e08539f7f.html"
+    },
+    {
+     "id": "44bc1d69-0ff1-5ad0-addc-0bfe9e5175b4",
+     "legacy_id": "p-ch55",
+     "file": "chapters/44bc1d69-0ff1-5ad0-addc-0bfe9e5175b4.html"
+    },
+    {
+     "id": "93938b53-b34e-52b8-ab71-ae65e674db1a",
+     "legacy_id": "p-ch56",
+     "file": "chapters/93938b53-b34e-52b8-ab71-ae65e674db1a.html"
+    },
+    {
+     "id": "000cad67-a13c-57f5-96ad-8cdd2b666e38",
+     "legacy_id": "p-ch57",
+     "file": "chapters/000cad67-a13c-57f5-96ad-8cdd2b666e38.html"
+    },
+    {
+     "id": "40bde4cd-1653-5a2a-b7b1-0d089c331ae5",
+     "legacy_id": "p-ch58",
+     "file": "chapters/40bde4cd-1653-5a2a-b7b1-0d089c331ae5.html"
+    }
+   ]
+  },
+  {
+   "id": "addcfb09-f635-502d-a890-5d7cce3bb79b",
+   "name": "行",
+   "intro_file": "volumes/addcfb09-f635-502d-a890-5d7cce3bb79b.html",
+   "chapters": [
+    {
+     "id": "86ac7615-9a71-57b3-934a-eaca9e640cf4",
+     "legacy_id": "p-ch59",
+     "file": "chapters/86ac7615-9a71-57b3-934a-eaca9e640cf4.html"
+    },
+    {
+     "id": "6762c235-1517-5af8-9001-6ac4e77aec03",
+     "legacy_id": "p-ch60",
+     "file": "chapters/6762c235-1517-5af8-9001-6ac4e77aec03.html"
+    },
+    {
+     "id": "648eed7b-8794-5458-929a-28b5f72186ad",
+     "legacy_id": "p-ch61",
+     "file": "chapters/648eed7b-8794-5458-929a-28b5f72186ad.html"
+    },
+    {
+     "id": "e585d218-55eb-52c7-9172-c3586f3c3707",
+     "legacy_id": "p-ch62",
+     "file": "chapters/e585d218-55eb-52c7-9172-c3586f3c3707.html"
+    },
+    {
+     "id": "1bff5f8f-c850-512b-a38d-7f77e0974f15",
+     "legacy_id": "p-ch63",
+     "file": "chapters/1bff5f8f-c850-512b-a38d-7f77e0974f15.html"
+    },
+    {
+     "id": "bfa6e8c9-4221-5814-892c-f92431052b04",
+     "legacy_id": "p-ch64",
+     "file": "chapters/bfa6e8c9-4221-5814-892c-f92431052b04.html"
+    },
+    {
+     "id": "e4cc7049-0007-5913-adb9-345a1a61aaa3",
+     "legacy_id": "p-ch65",
+     "file": "chapters/e4cc7049-0007-5913-adb9-345a1a61aaa3.html"
+    }
+   ]
+  },
+  {
+   "id": "a3b22493-67c6-59e5-8d02-9499299e4407",
+   "name": "店肆",
+   "intro_file": "volumes/a3b22493-67c6-59e5-8d02-9499299e4407.html",
+   "chapters": [
+    {
+     "id": "37a1a863-76fc-5cbe-9448-241fbc3ac2c5",
+     "file": "chapters/37a1a863-76fc-5cbe-9448-241fbc3ac2c5.html"
+    },
+    {
+     "id": "cdf26a54-f499-5997-93c7-b19848a8c449",
+     "file": "chapters/cdf26a54-f499-5997-93c7-b19848a8c449.html"
+    },
+    {
+     "id": "d2dbe487-8ea6-55f2-8653-5805cc34fa21",
+     "file": "chapters/d2dbe487-8ea6-55f2-8653-5805cc34fa21.html"
+    },
+    {
+     "id": "427d1b8a-ebde-57f8-a8ad-e1d0e3ea87d5",
+     "file": "chapters/427d1b8a-ebde-57f8-a8ad-e1d0e3ea87d5.html"
+    },
+    {
+     "id": "b80edb1e-3358-5d38-ba2e-1a43600e2258",
+     "file": "chapters/b80edb1e-3358-5d38-ba2e-1a43600e2258.html"
+    },
+    {
+     "id": "de09b381-58f4-5fcd-9ca2-d21d0b777657",
+     "file": "chapters/de09b381-58f4-5fcd-9ca2-d21d0b777657.html"
+    }
+   ]
+  },
+  {
+   "id": "d7303079-2c56-53d3-a36c-07c6467e3100",
+   "name": "当铺",
+   "intro_file": "volumes/d7303079-2c56-53d3-a36c-07c6467e3100.html",
+   "chapters": [
+    {
+     "id": "ee2bed68-5c91-5c25-865a-5755afa624f6",
+     "file": "chapters/ee2bed68-5c91-5c25-865a-5755afa624f6.html"
+    },
+    {
+     "id": "b52e6899-7cd6-528c-b6f0-8a9a00bb4279",
+     "file": "chapters/b52e6899-7cd6-528c-b6f0-8a9a00bb4279.html"
+    },
+    {
+     "id": "97e4bb21-3cf4-5df9-9870-e94f1262e3fc",
+     "file": "chapters/97e4bb21-3cf4-5df9-9870-e94f1262e3fc.html"
+    },
+    {
+     "id": "c081134f-cc0a-5deb-bff5-52a339cba309",
+     "file": "chapters/c081134f-cc0a-5deb-bff5-52a339cba309.html"
+    }
+   ]
+  },
+  {
+   "id": "9b1456bc-9175-5429-9504-4d8b62b04c58",
+   "name": "青楼",
+   "intro_file": "volumes/9b1456bc-9175-5429-9504-4d8b62b04c58.html",
+   "chapters": [
+    {
+     "id": "858dc40e-959f-5cc4-9073-1497630db527",
+     "file": "chapters/858dc40e-959f-5cc4-9073-1497630db527.html"
+    },
+    {
+     "id": "e781b07d-085e-58b9-97c6-daede43253c0",
+     "file": "chapters/e781b07d-085e-58b9-97c6-daede43253c0.html"
+    },
+    {
+     "id": "8c80782a-bbb3-581c-9dd0-55be3a88708d",
+     "file": "chapters/8c80782a-bbb3-581c-9dd0-55be3a88708d.html"
+    },
+    {
+     "id": "d0fa63ec-4945-5250-93f2-b46fc43d11b0",
+     "file": "chapters/d0fa63ec-4945-5250-93f2-b46fc43d11b0.html"
+    },
+    {
+     "id": "94cf039d-2cbd-5b37-a104-0adf611bba6b",
+     "file": "chapters/94cf039d-2cbd-5b37-a104-0adf611bba6b.html"
+    }
+   ]
+  },
+  {
+   "id": "e8608d62-8abc-4b9d-8e45-6c3e30b16ad9",
+   "name": "百业",
+   "intro_file": "volumes/e8608d62-8abc-4b9d-8e45-6c3e30b16ad9.html",
+   "chapters": [
+    {
+     "id": "043620a9-0633-4058-ac8e-75fb1e585aed",
+     "file": "chapters/043620a9-0633-4058-ac8e-75fb1e585aed.html"
+    },
+    {
+     "id": "b15af4a4-9461-4bd1-b6f2-64bff4d041e4",
+     "file": "chapters/b15af4a4-9461-4bd1-b6f2-64bff4d041e4.html"
+    },
+    {
+     "id": "5d52b692-b5aa-4899-925b-54606d545c47",
+     "file": "chapters/5d52b692-b5aa-4899-925b-54606d545c47.html"
+    },
+    {
+     "id": "6108f146-73bb-4518-86c2-e8b271b90216",
+     "file": "chapters/6108f146-73bb-4518-86c2-e8b271b90216.html"
+    },
+    {
+     "id": "ff78cb8f-498f-48e0-8b0b-07a0e14dd950",
+     "file": "chapters/ff78cb8f-498f-48e0-8b0b-07a0e14dd950.html"
+    },
+    {
+     "id": "c02f9e2d-fa7c-41b7-a0d0-15e9bac95474",
+     "file": "chapters/c02f9e2d-fa7c-41b7-a0d0-15e9bac95474.html"
+    },
+    {
+     "id": "251e1d62-1c6f-4abd-b14b-7dbc0f71ede4",
+     "file": "chapters/251e1d62-1c6f-4abd-b14b-7dbc0f71ede4.html"
+    },
+    {
+     "id": "9c685c59-77ae-4452-920e-e1f94130eb25",
+     "file": "chapters/9c685c59-77ae-4452-920e-e1f94130eb25.html"
+    },
+    {
+     "id": "b0688ced-9f0c-4e5d-9001-8f0f5c8e37ce",
+     "file": "chapters/b0688ced-9f0c-4e5d-9001-8f0f5c8e37ce.html"
+    },
+    {
+     "id": "0497a657-f5c0-4be2-9ef4-7dcbaf0d5610",
+     "file": "chapters/0497a657-f5c0-4be2-9ef4-7dcbaf0d5610.html"
+    }
+   ]
+  },
+  {
+   "id": "bf7dabbd-99a6-5ed8-a4a6-7e50945b755d",
+   "name": "待归位（临时）",
+   "intro_file": "volumes/bf7dabbd-99a6-5ed8-a4a6-7e50945b755d.html",
+   "provisional": true,
+   "chapters": []
+  }
+ ],
+ "appendices": [
+  {
+   "id": "p-appx",
+   "file": "pages/p-appx.html",
+   "nav_no": "附",
+   "nav_title": "三十九个问题：从生火到捕鱼",
+   "badge": ""
+  },
+  {
+   "id": "p-db",
+   "file": "pages/p-db.html",
+   "nav_no": "附+",
+   "nav_title": "短剧数据库：11.8 万条穿越剧",
+   "badge": ""
+  }
+ ],
+ "skills": [
+  {
+   "title": "技能 · 火与食",
+   "items": [
+    {
+     "id": "p-sk01",
+     "nav_no": "01",
+     "nav_title": "技能：如何生火",
+     "badge": ""
+    },
+    {
+     "id": "p-sk02",
+     "nav_no": "02",
+     "nav_title": "技能：如何留住火种",
+     "badge": ""
+    },
+    {
+     "id": "p-sk03",
+     "nav_no": "03",
+     "nav_title": "技能：如何得到能喝的水",
+     "badge": ""
+    },
+    {
+     "id": "p-sk04",
+     "nav_no": "04",
+     "nav_title": "技能：如何制盐",
+     "badge": ""
+    },
+    {
+     "id": "p-sk05",
+     "nav_no": "05",
+     "nav_title": "技能：如何制糖",
+     "badge": ""
+    },
+    {
+     "id": "p-sk06",
+     "nav_no": "06",
+     "nav_title": "技能：如何酿酒与制曲",
+     "badge": ""
+    },
+    {
+     "id": "p-sk07",
+     "nav_no": "07",
+     "nav_title": "技能：如何存粮过一年",
+     "badge": ""
+    }
+   ]
+  },
+  {
+   "title": "技能 · 衣与居",
+   "items": [
+    {
+     "id": "p-sk08",
+     "nav_no": "08",
+     "nav_title": "技能：如何做肥皂",
+     "badge": ""
+    },
+    {
+     "id": "p-sk09",
+     "nav_no": "09",
+     "nav_title": "技能：如何制作香水",
+     "badge": ""
+    },
+    {
+     "id": "p-sk10",
+     "nav_no": "10",
+     "nav_title": "技能：如何造纸",
+     "badge": ""
+    },
+    {
+     "id": "p-sk11",
+     "nav_no": "11",
+     "nav_title": "技能：如何制墨做笔",
+     "badge": ""
+    },
+    {
+     "id": "p-sk12",
+     "nav_no": "12",
+     "nav_title": "技能：如何烧砖瓦",
+     "badge": ""
+    },
+    {
+     "id": "p-sk13",
+     "nav_no": "13",
+     "nav_title": "技能：如何制陶",
+     "badge": ""
+    },
+    {
+     "id": "p-sk14",
+     "nav_no": "14",
+     "nav_title": "技能：如何制瓷",
+     "badge": ""
+    },
+    {
+     "id": "p-sk15",
+     "nav_no": "15",
+     "nav_title": "技能：如何制玻璃",
+     "badge": ""
+    }
+   ]
+  },
+  {
+   "title": "技能 · 身与医",
+   "items": [
+    {
+     "id": "p-sk16",
+     "nav_no": "16",
+     "nav_title": "技能：如何止血缝合",
+     "badge": ""
+    },
+    {
+     "id": "p-sk17",
+     "nav_no": "17",
+     "nav_title": "技能：如何退热治伤风",
+     "badge": ""
+    },
+    {
+     "id": "p-sk18",
+     "nav_no": "18",
+     "nav_title": "技能：如何防瘟疫",
+     "badge": ""
+    },
+    {
+     "id": "p-sk19",
+     "nav_no": "19",
+     "nav_title": "技能：如何接生",
+     "badge": ""
+    },
+    {
+     "id": "p-sk20",
+     "nav_no": "20",
+     "nav_title": "技能：如何认草药",
+     "badge": ""
+    }
+   ]
+  },
+  {
+   "title": "技能 · 器与兵",
+   "items": [
+    {
+     "id": "p-sk21",
+     "nav_no": "21",
+     "nav_title": "技能：如何辨方向",
+     "badge": ""
+    },
+    {
+     "id": "p-sk22",
+     "nav_no": "22",
+     "nav_title": "技能：如何冶铁锻钢",
+     "badge": ""
+    },
+    {
+     "id": "p-sk23",
+     "nav_no": "23",
+     "nav_title": "技能：如何打制兵器",
+     "badge": ""
+    },
+    {
+     "id": "p-sk24",
+     "nav_no": "24",
+     "nav_title": "技能：如何制作火药",
+     "badge": ""
+    },
+    {
+     "id": "p-sk25",
+     "nav_no": "25",
+     "nav_title": "技能：如何造火器",
+     "badge": ""
+    }
+   ]
+  },
+  {
+   "title": "技能 · 时与数",
+   "items": [
+    {
+     "id": "p-sk26",
+     "nav_no": "26",
+     "nav_title": "技能：如何看天时",
+     "badge": ""
+    },
+    {
+     "id": "p-sk27",
+     "nav_no": "27",
+     "nav_title": "技能：如何丈量田亩",
+     "badge": ""
+    },
+    {
+     "id": "p-sk28",
+     "nav_no": "28",
+     "nav_title": "技能：如何记账打算盘",
+     "badge": ""
+    },
+    {
+     "id": "p-sk29",
+     "nav_no": "29",
+     "nav_title": "技能：如何看懂年号干支",
+     "badge": ""
+    }
+   ]
+  },
+  {
+   "title": "技能 · 渔猎",
+   "items": [
+    {
+     "id": "p-sk30",
+     "nav_no": "30",
+     "nav_title": "技能：如何捕鱼",
+     "badge": ""
+    }
+   ]
+  },
+  {
+   "title": "技能 · 补遗（31–39）",
+   "items": [
+    {
+     "id": "p-sk31",
+     "nav_no": "31",
+     "nav_title": "技能：如何烧水泥",
+     "badge": ""
+    },
+    {
+     "id": "p-sk32",
+     "nav_no": "32",
+     "nav_title": "技能：如何制冰与提硝",
+     "badge": ""
+    },
+    {
+     "id": "p-sk33",
+     "nav_no": "33",
+     "nav_title": "技能：如何蒸烧酒与做消毒酒精",
+     "badge": ""
+    },
+    {
+     "id": "p-sk34",
+     "nav_no": "34",
+     "nav_title": "技能：如何清创与用大蒜",
+     "badge": ""
+    },
+    {
+     "id": "p-sk35",
+     "nav_no": "35",
+     "nav_title": "技能：如何找水打井",
+     "badge": ""
+    },
+    {
+     "id": "p-sk36",
+     "nav_no": "36",
+     "nav_title": "技能：如何发电与用电",
+     "badge": ""
+    },
+    {
+     "id": "p-sk37",
+     "nav_no": "37",
+     "nav_title": "技能：如何找矿",
+     "badge": ""
+    },
+    {
+     "id": "p-sk38",
+     "nav_no": "38",
+     "nav_title": "技能：只能带十公斤种子",
+     "badge": ""
+    },
+    {
+     "id": "p-sk39",
+     "nav_no": "39",
+     "nav_title": "技能：只能带二十公斤东西",
+     "badge": ""
+    }
+   ]
+  }
+ ]
+}

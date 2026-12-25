@@ -2,8 +2,8 @@
 
 一部用现代科学、生存技能和历史常识写给普通人的“穿越”百科手册。
 
-当前版本：**v0.3**  
-规模：**十四卷 · 六十五章 · 三百八十六条**  
+当前版本：**v0.4**  
+规模：**二十一卷 · 一百一十章 · 七百二十一节**  
 正文：约 36 万字，另有短剧数据报告、技能卡与附录。
 
 编者：**穿越仙人（715131524@qq.com）**
@@ -20,7 +20,14 @@
 
 下载仓库后，直接用浏览器打开 `index.html`。
 
-书稿是单文件 HTML，图片放在 `assets/`，不依赖 Node、Jekyll 或其他构建工具。
+`index.html` 由 `book/` 源文件构建生成；修改书稿请改 `book/`，然后运行：
+
+```powershell
+pip install -r requirements.txt
+python tools/build_book.py
+```
+
+卷、章、节都使用固定 UUID，卷组与顺序只由 `book/manifest.json` 决定；插入、移动章节或并卷、拆卷只改清单，卷号、章号、节号、目录、索引和交叉引用会自动重算。详见 `book/README.md`。
 
 ## 内容范围
 
@@ -34,12 +41,14 @@
 
 ```text
 .
-├── index.html              # 全书正文入口
+├── index.html              # 全书正文入口（由 book/ 构建生成）
+├── book/                   # 书稿源文件：manifest、章节、页面、模板
 ├── assets/                 # 书稿插图
 ├── skills/                 # 39 篇技能卡
 ├── 短剧穿越库/
 │   └── 穿越短剧类型学报告.html
 ├── tools/
+│   ├── build_book.py       # 从 book/ 生成 index.html
 │   ├── build_pdf.py        # 生成 A4 打印版 PDF 的脚本
 │   └── LICENSE             # MIT License
 ├── LICENSE                 # 书稿正文 CC BY-NC-SA 4.0
@@ -55,7 +64,7 @@
 - 必须署名、注明是否修改；
 - 改编后的文字须以相同许可共享。
 
-**代码部分** `tools/build_pdf.py` 采用 MIT License，见 `tools/LICENSE`。
+**代码部分** `tools/build_book.py`、`tools/build_pdf.py` 采用 MIT License，见 `tools/LICENSE`。
 
 **图片与第三方引用内容不在 CC 授权范围内。** 具体见 `NOTICE.md`。
 
